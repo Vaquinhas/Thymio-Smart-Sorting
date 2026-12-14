@@ -1,0 +1,1613 @@
+ficheiro,etiqueta,metodo,marker_id,x_cm,y_cm,cor,forma
+cube/20261213_155451_570_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155451_570_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155451_570_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155451_570_3.png,plain,sem ArUco,,82.8,21.0,plain,unknown
+plain/20261213_155451_570_4.png,plain,sem ArUco,,61.9,28.1,plain,unknown
+cube/20261213_155452_074_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155452_074_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155452_074_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155452_074_3.png,plain,sem ArUco,,82.3,21.2,plain,unknown
+plain/20261213_155452_074_4.png,plain,sem ArUco,,62.1,27.5,plain,unknown
+cube/20261213_155452_609_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155452_609_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155452_609_2.png,cylinder,Cor+Forma 15/15,,47.9,11.0,cylinder,cylinder
+plain/20261213_155452_609_3.png,plain,sem ArUco,,82.7,21.1,plain,unknown
+plain/20261213_155452_609_4.png,plain,sem ArUco,,62.2,27.7,plain,unknown
+cube/20261213_155453_155_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155453_155_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155453_155_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155453_155_3.png,plain,sem ArUco,,82.5,21.2,plain,unknown
+plain/20261213_155453_155_4.png,plain,sem ArUco,,62.0,28.3,plain,unknown
+cube/20261213_155453_685_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155453_685_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155453_685_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155453_685_3.png,plain,sem ArUco,,82.7,21.2,plain,unknown
+plain/20261213_155453_685_4.png,plain,sem ArUco,,61.5,27.7,plain,unknown
+cube/20261213_155454_246_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155454_246_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155454_246_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155454_246_3.png,plain,sem ArUco,,82.6,21.1,plain,unknown
+plain/20261213_155454_246_4.png,plain,sem ArUco,,61.8,27.5,plain,unknown
+cube/20261213_155454_784_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155454_784_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155454_784_2.png,cylinder,Cor+Forma 15/15,,47.9,11.0,cylinder,cylinder
+plain/20261213_155454_784_3.png,plain,sem ArUco,,82.4,21.3,plain,unknown
+plain/20261213_155454_784_4.png,plain,sem ArUco,,61.9,27.6,plain,unknown
+cube/20261213_155455_292_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155455_292_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155455_292_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+plain/20261213_155455_292_3.png,plain,sem ArUco,,82.6,21.1,plain,unknown
+plain/20261213_155455_292_4.png,plain,sem ArUco,,62.0,27.5,plain,unknown
+cube/20261213_155455_835_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155455_835_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155455_835_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+cube/20261213_155456_348_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155456_348_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155456_348_2.png,cylinder,Cor+Forma 15/15,,47.8,11.0,cylinder,cylinder
+cube/20261213_155456_844_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155456_844_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155456_844_2.png,cylinder,Cor+Forma 15/15,,47.7,10.8,cylinder,cylinder
+plain/20261213_155456_844_3.png,plain,sem ArUco,,32.4,64.6,plain,unknown
+cube/20261213_155457_373_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155457_373_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155457_373_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+plain/20261213_155457_373_3.png,plain,sem ArUco,,32.3,64.5,plain,unknown
+cube/20261213_155457_893_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155457_893_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155457_893_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+plain/20261213_155457_893_3.png,plain,sem ArUco,,32.3,64.2,plain,unknown
+cube/20261213_155458_435_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155458_435_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155458_435_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+plain/20261213_155458_435_3.png,plain,sem ArUco,,32.3,64.2,plain,unknown
+cube/20261213_155458_956_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155458_956_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155458_956_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+plain/20261213_155458_956_3.png,plain,sem ArUco,,32.4,64.6,plain,unknown
+plain/20261213_155458_956_4.png,plain,sem ArUco,,73.6,28.3,plain,unknown
+cube/20261213_155459_487_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155459_487_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155459_487_2.png,cylinder,Cor+Forma 15/15,,47.8,10.9,cylinder,cylinder
+plain/20261213_155459_487_3.png,plain,sem ArUco,,32.6,64.5,plain,unknown
+plain/20261213_155459_487_4.png,plain,sem ArUco,,73.8,28.5,plain,unknown
+plain/20261213_155459_487_5.png,plain,sem ArUco,,82.7,29.2,plain,unknown
+cube/20261213_155500_020_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155500_020_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155500_020_2.png,cylinder,Cor+Forma 14/15,,45.6,9.0,cylinder,cylinder
+cylinder/20261213_155500_020_3.png,cylinder,Cor+Forma 0/2,,38.9,3.9,cylinder,unknown
+plain/20261213_155500_020_4.png,plain,sem ArUco,,32.6,64.5,plain,unknown
+plain/20261213_155500_020_5.png,plain,sem ArUco,,73.6,28.1,plain,unknown
+plain/20261213_155500_020_6.png,plain,sem ArUco,,82.7,29.2,plain,unknown
+cube/20261213_155500_558_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155500_558_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155500_558_2.png,cylinder,Cor+Forma 12/15,,50.5,10.5,cylinder,cylinder
+cylinder/20261213_155500_558_3.png,cylinder,Cor+Forma 2/7,,43.7,6.8,cylinder,unknown
+plain/20261213_155500_558_4.png,plain,sem ArUco,,32.4,64.6,plain,unknown
+plain/20261213_155500_558_5.png,plain,sem ArUco,,73.8,28.6,plain,unknown
+plain/20261213_155500_558_6.png,plain,sem ArUco,,82.8,29.2,plain,unknown
+cube/20261213_155501_084_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155501_084_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155501_084_2.png,cylinder,Cor+Forma 2/8,,45.6,7.0,cylinder,unknown
+plain/20261213_155501_084_3.png,plain,sem ArUco,,32.5,64.2,plain,unknown
+plain/20261213_155501_084_4.png,plain,sem ArUco,,73.8,28.5,plain,unknown
+plain/20261213_155501_084_5.png,plain,sem ArUco,,82.7,29.1,plain,unknown
+cube/20261213_155501_604_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155501_604_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155501_604_2.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155501_604_3.png,plain,sem ArUco,,33.3,64.4,plain,unknown
+plain/20261213_155501_604_4.png,plain,sem ArUco,,73.9,28.6,plain,unknown
+plain/20261213_155501_604_5.png,plain,sem ArUco,,82.5,29.2,plain,unknown
+cube/20261213_155502_114_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155502_114_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155502_114_2.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155502_114_3.png,plain,sem ArUco,,32.5,64.5,plain,unknown
+plain/20261213_155502_114_4.png,plain,sem ArUco,,73.8,28.3,plain,unknown
+plain/20261213_155502_114_5.png,plain,sem ArUco,,82.6,29.2,plain,unknown
+cube/20261213_155502_676_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155502_676_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155502_676_2.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155502_676_3.png,cylinder,Cor+Forma 0/1,,44.7,7.3,cylinder,unknown
+plain/20261213_155502_676_4.png,plain,sem ArUco,,32.6,64.4,plain,unknown
+plain/20261213_155502_676_5.png,plain,sem ArUco,,82.7,29.1,plain,unknown
+cube/20261213_155503_201_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155503_201_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155503_201_2.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155503_201_3.png,plain,sem ArUco,,32.8,64.8,plain,unknown
+cube/20261213_155503_750_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155503_750_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155503_750_2.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155503_750_3.png,plain,sem ArUco,,32.0,65.2,plain,unknown
+plain/20261213_155503_750_4.png,plain,sem ArUco,,73.6,28.1,plain,unknown
+cube/20261213_155504_271_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155504_271_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155504_271_2.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155504_271_3.png,plain,sem ArUco,,32.3,64.4,plain,unknown
+plain/20261213_155504_271_4.png,plain,sem ArUco,,73.5,27.9,plain,unknown
+cube/20261213_155504_811_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155504_811_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155504_811_2.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155504_811_3.png,plain,sem ArUco,,32.5,64.5,plain,unknown
+plain/20261213_155504_811_4.png,plain,sem ArUco,,73.2,27.5,plain,unknown
+cube/20261213_155505_357_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155505_357_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155505_357_2.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155505_357_3.png,plain,sem ArUco,,32.4,64.4,plain,unknown
+cube/20261213_155505_892_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155505_892_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155505_892_2.png,plain,sem ArUco,,32.8,64.8,plain,unknown
+plain/20261213_155505_892_3.png,plain,sem ArUco,,82.9,29.1,plain,unknown
+cube/20261213_155506_486_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155506_486_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155506_486_2.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155506_486_3.png,plain,sem ArUco,,32.3,64.3,plain,unknown
+plain/20261213_155506_486_4.png,plain,sem ArUco,,83.0,29.0,plain,unknown
+plain/20261213_155506_486_5.png,plain,sem ArUco,,23.2,32.9,plain,unknown
+cube/20261213_155507_029_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155507_029_1.png,cylinder,ArUco,41,43.8,10.9,unknown,unknown
+cylinder/20261213_155507_029_2.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155507_029_3.png,plain,sem ArUco,,31.0,64.7,plain,unknown
+plain/20261213_155507_029_4.png,plain,sem ArUco,,83.0,29.0,plain,unknown
+plain/20261213_155507_029_5.png,plain,sem ArUco,,23.2,32.9,plain,unknown
+cube/20261213_155507_562_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155507_562_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155507_562_2.png,plain,sem ArUco,,32.4,62.9,plain,unknown
+plain/20261213_155507_562_3.png,plain,sem ArUco,,83.0,29.1,plain,unknown
+plain/20261213_155507_562_4.png,plain,sem ArUco,,23.3,33.0,plain,unknown
+plain/20261213_155507_562_5.png,plain,sem ArUco,,44.4,7.6,plain,unknown
+cube/20261213_155508_091_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155508_091_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155508_091_2.png,plain,sem ArUco,,32.5,64.2,plain,unknown
+plain/20261213_155508_091_3.png,plain,sem ArUco,,81.4,29.5,plain,unknown
+plain/20261213_155508_091_4.png,plain,sem ArUco,,23.5,33.7,plain,unknown
+plain/20261213_155508_091_5.png,plain,sem ArUco,,48.9,7.1,plain,unknown
+cube/20261213_155508_615_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155508_615_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155508_615_2.png,plain,sem ArUco,,32.4,64.4,plain,unknown
+plain/20261213_155508_615_3.png,plain,sem ArUco,,83.0,29.0,plain,unknown
+plain/20261213_155508_615_4.png,plain,sem ArUco,,23.8,34.7,plain,unknown
+cube/20261213_155509_141_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155509_141_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155509_141_2.png,plain,sem ArUco,,32.5,64.6,plain,unknown
+plain/20261213_155509_141_3.png,plain,sem ArUco,,23.6,33.8,plain,unknown
+cube/20261213_155509_639_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155509_639_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155509_639_2.png,plain,sem ArUco,,32.3,64.3,plain,unknown
+plain/20261213_155509_639_3.png,plain,sem ArUco,,22.6,33.4,plain,unknown
+plain/20261213_155509_639_4.png,plain,sem ArUco,,82.6,22.1,plain,unknown
+cube/20261213_155510_150_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155510_150_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155510_150_2.png,plain,sem ArUco,,32.5,64.6,plain,unknown
+plain/20261213_155510_150_3.png,plain,sem ArUco,,82.7,22.2,plain,unknown
+cube/20261213_155510_675_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155510_675_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155510_675_2.png,plain,sem ArUco,,32.4,64.4,plain,unknown
+plain/20261213_155510_675_3.png,plain,sem ArUco,,82.2,22.0,plain,unknown
+cube/20261213_155511_179_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155511_179_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155511_179_2.png,plain,sem ArUco,,32.5,64.1,plain,unknown
+plain/20261213_155511_179_3.png,plain,sem ArUco,,82.7,21.8,plain,unknown
+cube/20261213_155511_690_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155511_690_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155511_690_2.png,plain,sem ArUco,,33.3,64.5,plain,unknown
+plain/20261213_155511_690_3.png,plain,sem ArUco,,82.3,22.0,plain,unknown
+cube/20261213_155512_201_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155512_201_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155512_201_2.png,plain,sem ArUco,,32.6,64.5,plain,unknown
+plain/20261213_155512_201_3.png,plain,sem ArUco,,82.6,22.2,plain,unknown
+cube/20261213_155512_708_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155512_708_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155512_708_2.png,plain,sem ArUco,,32.3,64.1,plain,unknown
+plain/20261213_155512_708_3.png,plain,sem ArUco,,82.4,21.5,plain,unknown
+cube/20261213_155513_282_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155513_282_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155513_282_2.png,plain,sem ArUco,,32.0,64.2,plain,unknown
+plain/20261213_155513_282_3.png,plain,sem ArUco,,82.8,22.1,plain,unknown
+cube/20261213_155513_806_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155513_806_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155513_806_2.png,plain,sem ArUco,,32.2,64.5,plain,unknown
+plain/20261213_155513_806_3.png,plain,sem ArUco,,82.7,21.6,plain,unknown
+cube/20261213_155514_293_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155514_293_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155514_293_2.png,cylinder,Cor+Forma 0/1,,23.1,14.9,cylinder,unknown
+plain/20261213_155514_293_3.png,plain,sem ArUco,,32.2,64.3,plain,unknown
+plain/20261213_155514_293_4.png,plain,sem ArUco,,82.8,22.1,plain,unknown
+cube/20261213_155514_871_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155514_871_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155514_871_2.png,plain,sem ArUco,,32.3,64.2,plain,unknown
+plain/20261213_155514_871_3.png,plain,sem ArUco,,82.6,22.1,plain,unknown
+cube/20261213_155515_366_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155515_366_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155515_366_2.png,plain,sem ArUco,,32.6,64.6,plain,unknown
+plain/20261213_155515_366_3.png,plain,sem ArUco,,82.7,22.2,plain,unknown
+cube/20261213_155515_901_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155515_901_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155515_901_2.png,plain,sem ArUco,,32.7,64.6,plain,unknown
+plain/20261213_155515_901_3.png,plain,sem ArUco,,82.4,21.7,plain,unknown
+cube/20261213_155516_414_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155516_414_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155516_414_2.png,plain,sem ArUco,,32.5,64.7,plain,unknown
+plain/20261213_155516_414_3.png,plain,sem ArUco,,82.6,21.7,plain,unknown
+cube/20261213_155516_940_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155516_940_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155516_940_2.png,cylinder,Cor+Forma 0/1,,39.3,4.4,cylinder,unknown
+plain/20261213_155516_940_3.png,plain,sem ArUco,,32.6,64.8,plain,unknown
+plain/20261213_155516_940_4.png,plain,sem ArUco,,82.5,21.4,plain,unknown
+cube/20261213_155517_436_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155517_436_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155517_436_2.png,plain,sem ArUco,,33.1,64.2,plain,unknown
+plain/20261213_155517_436_3.png,plain,sem ArUco,,82.7,22.2,plain,unknown
+cube/20261213_155517_966_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155517_966_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155517_966_2.png,plain,sem ArUco,,32.5,64.5,plain,unknown
+plain/20261213_155517_966_3.png,plain,sem ArUco,,82.6,22.2,plain,unknown
+cube/20261213_155518_485_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155518_485_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155518_485_2.png,plain,sem ArUco,,32.7,64.8,plain,unknown
+plain/20261213_155518_485_3.png,plain,sem ArUco,,82.6,22.2,plain,unknown
+plain/20261213_155518_485_4.png,plain,sem ArUco,,50.1,10.5,plain,unknown
+cube/20261213_155519_025_0.png,cube,ArUco,31,24.3,48.1,unknown,unknown
+cylinder/20261213_155519_025_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155519_025_2.png,plain,sem ArUco,,32.5,64.8,plain,unknown
+plain/20261213_155519_025_3.png,plain,sem ArUco,,82.6,22.3,plain,unknown
+plain/20261213_155519_025_4.png,plain,sem ArUco,,50.4,15.8,plain,unknown
+cube/20261213_155519_540_0.png,cube,ArUco,31,24.3,48.1,unknown,unknown
+cylinder/20261213_155519_540_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155519_540_2.png,plain,sem ArUco,,32.7,64.7,plain,unknown
+plain/20261213_155519_540_3.png,plain,sem ArUco,,82.7,22.3,plain,unknown
+plain/20261213_155519_540_4.png,plain,sem ArUco,,49.0,12.6,plain,unknown
+cube/20261213_155520_067_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155520_067_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155520_067_2.png,plain,sem ArUco,,32.5,64.6,plain,unknown
+plain/20261213_155520_067_3.png,plain,sem ArUco,,82.6,22.2,plain,unknown
+plain/20261213_155520_067_4.png,plain,sem ArUco,,44.1,10.4,plain,unknown
+cube/20261213_155520_606_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155520_606_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155520_606_2.png,plain,sem ArUco,,32.8,64.7,plain,unknown
+plain/20261213_155520_606_3.png,plain,sem ArUco,,82.6,22.1,plain,unknown
+plain/20261213_155520_606_4.png,plain,sem ArUco,,39.8,9.7,plain,unknown
+cube/20261213_155521_134_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155521_134_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155521_134_2.png,cylinder,Cor+Forma 1/1,,4.9,6.6,cylinder,cylinder
+plain/20261213_155521_134_3.png,plain,sem ArUco,,32.5,64.3,plain,unknown
+plain/20261213_155521_134_4.png,plain,sem ArUco,,82.7,22.1,plain,unknown
+cube/20261213_155521_653_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155521_653_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155521_653_2.png,plain,sem ArUco,,33.2,64.3,plain,unknown
+plain/20261213_155521_653_3.png,plain,sem ArUco,,82.4,21.9,plain,unknown
+plain/20261213_155521_653_4.png,plain,sem ArUco,,9.5,11.0,plain,unknown
+cube/20261213_155522_194_0.png,cube,ArUco,31,24.3,48.1,unknown,unknown
+cylinder/20261213_155522_194_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155522_194_2.png,plain,sem ArUco,,32.3,64.4,plain,unknown
+plain/20261213_155522_194_3.png,plain,sem ArUco,,82.4,22.1,plain,unknown
+plain/20261213_155522_194_4.png,plain,sem ArUco,,8.7,19.6,plain,unknown
+cube/20261213_155522_718_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155522_718_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155522_718_2.png,plain,sem ArUco,,32.7,64.7,plain,unknown
+plain/20261213_155522_718_3.png,plain,sem ArUco,,82.7,22.2,plain,unknown
+plain/20261213_155522_718_4.png,plain,sem ArUco,,8.8,19.5,plain,unknown
+cube/20261213_155523_280_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155523_280_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155523_280_2.png,plain,sem ArUco,,33.3,64.3,plain,unknown
+plain/20261213_155523_280_3.png,plain,sem ArUco,,82.6,22.1,plain,unknown
+plain/20261213_155523_280_4.png,plain,sem ArUco,,9.2,16.9,plain,unknown
+cube/20261213_155523_806_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155523_806_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155523_806_2.png,plain,sem ArUco,,33.4,64.6,plain,unknown
+plain/20261213_155523_806_3.png,plain,sem ArUco,,82.6,22.2,plain,unknown
+cube/20261213_155524_335_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155524_335_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155524_335_2.png,plain,sem ArUco,,32.0,65.3,plain,unknown
+cube/20261213_155524_860_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155524_860_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+plain/20261213_155524_860_2.png,plain,sem ArUco,,32.7,64.7,plain,unknown
+cube/20261213_155525_379_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155525_379_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155525_379_2.png,plain,sem ArUco,,32.6,64.4,plain,unknown
+plain/20261213_155525_379_3.png,plain,sem ArUco,,62.2,66.4,plain,unknown
+plain/20261213_155525_379_4.png,plain,sem ArUco,,82.3,22.0,plain,unknown
+cube/20261213_155525_917_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155525_917_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155525_917_2.png,plain,sem ArUco,,32.5,64.8,plain,unknown
+plain/20261213_155525_917_3.png,plain,sem ArUco,,82.6,22.3,plain,unknown
+cube/20261213_155526_442_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155526_442_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+plain/20261213_155526_442_2.png,plain,sem ArUco,,32.9,64.9,plain,unknown
+cube/20261213_155526_952_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155526_952_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155526_952_2.png,cylinder,Cor+Forma 1/1,,82.1,12.2,cylinder,cylinder
+plain/20261213_155526_952_3.png,plain,sem ArUco,,32.5,64.4,plain,unknown
+cube/20261213_155527_470_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155527_470_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155527_470_2.png,cylinder,Cor+Forma 4/4,,82.1,12.1,cylinder,cylinder
+plain/20261213_155527_470_3.png,plain,sem ArUco,,32.6,64.5,plain,unknown
+cube/20261213_155527_999_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155527_999_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155527_999_2.png,cylinder,Cor+Forma 9/9,,82.2,12.1,cylinder,cylinder
+plain/20261213_155527_999_3.png,plain,sem ArUco,,33.3,64.3,plain,unknown
+cube/20261213_155528_528_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155528_528_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+plain/20261213_155528_528_2.png,plain,sem ArUco,,33.3,64.3,plain,unknown
+cube/20261213_155529_034_0.png,cube,ArUco,31,24.3,48.1,unknown,unknown
+cylinder/20261213_155529_034_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155529_034_2.png,cylinder,Cor+Forma 3/3,,65.5,20.7,cylinder,cylinder
+plain/20261213_155529_034_3.png,plain,sem ArUco,,32.6,64.3,plain,unknown
+plain/20261213_155529_034_4.png,plain,sem ArUco,,85.6,3.9,plain,unknown
+cube/20261213_155529_598_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155529_598_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155529_598_2.png,cylinder,Cor+Forma 10/10,,65.4,20.7,cylinder,cylinder
+plain/20261213_155529_598_3.png,plain,sem ArUco,,32.7,64.8,plain,unknown
+plain/20261213_155529_598_4.png,plain,sem ArUco,,61.4,66.9,plain,unknown
+cube/20261213_155530_101_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155530_101_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155530_101_2.png,cylinder,Cor+Forma 15/15,,65.4,20.7,cylinder,cylinder
+plain/20261213_155530_101_3.png,plain,sem ArUco,,32.6,64.6,plain,unknown
+cube/20261213_155530_605_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155530_605_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155530_605_2.png,cylinder,Cor+Forma 15/15,,65.5,20.7,cylinder,cylinder
+plain/20261213_155530_605_3.png,plain,sem ArUco,,32.4,64.4,plain,unknown
+cube/20261213_155531_130_0.png,cube,ArUco,31,24.2,48.2,unknown,unknown
+cylinder/20261213_155531_130_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155531_130_2.png,cylinder,Cor+Forma 15/15,,65.4,20.7,cylinder,cylinder
+cube/20261213_155531_649_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155531_649_1.png,cylinder,ArUco,40,81.6,59.7,unknown,unknown
+cylinder/20261213_155531_649_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cube/20261213_155532_158_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155532_158_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155532_158_2.png,cylinder,Cor+Forma 15/15,,65.5,20.9,cylinder,cylinder
+cube/20261213_155532_687_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155532_687_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155532_687_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+plain/20261213_155532_687_3.png,plain,sem ArUco,,91.3,73.6,plain,unknown
+plain/20261213_155532_687_4.png,plain,sem ArUco,,61.4,65.8,plain,unknown
+cube/20261213_155533_208_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155533_208_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155533_208_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+plain/20261213_155533_208_3.png,plain,sem ArUco,,94.3,73.0,plain,unknown
+plain/20261213_155533_208_4.png,plain,sem ArUco,,62.4,65.3,plain,unknown
+cube/20261213_155533_722_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155533_722_1.png,cylinder,ArUco,40,81.5,59.6,unknown,unknown
+cylinder/20261213_155533_722_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cube/20261213_155534_230_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155534_230_1.png,cylinder,ArUco,40,81.6,59.7,unknown,unknown
+cylinder/20261213_155534_230_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cube/20261213_155534_745_0.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155534_745_1.png,cylinder,ArUco,40,81.6,59.6,unknown,unknown
+cylinder/20261213_155534_745_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155535_241_0.png,cylinder,ArUco,40,81.4,59.7,unknown,unknown
+cube/20261213_155535_241_1.png,cube,ArUco,31,24.3,48.2,unknown,unknown
+cylinder/20261213_155535_241_2.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cylinder/20261213_155535_779_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155535_779_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155536_345_0.png,cube,ArUco,31,24.4,48.1,unknown,unknown
+cylinder/20261213_155536_345_1.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155536_345_2.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+plain/20261213_155536_345_3.png,plain,sem ArUco,,40.5,25.9,plain,unknown
+plain/20261213_155536_345_4.png,plain,sem ArUco,,26.6,74.1,plain,unknown
+plain/20261213_155536_345_5.png,plain,sem ArUco,,90.5,77.2,plain,unknown
+cube/20261213_155536_864_0.png,cube,ArUco,31,24.4,48.2,unknown,unknown
+cylinder/20261213_155536_864_1.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155536_864_2.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+uncertain/20261213_155536_864_3.png,uncertain,Cor+Forma 0/3,,94.9,78.3,cylinder,cube
+plain/20261213_155536_864_4.png,plain,sem ArUco,,40.5,25.4,plain,unknown
+plain/20261213_155536_864_5.png,plain,sem ArUco,,90.2,76.4,plain,unknown
+plain/20261213_155536_864_6.png,plain,sem ArUco,,10.6,74.6,plain,unknown
+cube/20261213_155537_390_0.png,cube,ArUco,31,24.4,48.2,unknown,unknown
+cylinder/20261213_155537_390_1.png,cylinder,ArUco,40,81.2,59.5,unknown,unknown
+cylinder/20261213_155537_390_2.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cylinder/20261213_155537_390_3.png,cylinder,Cor+Forma 0/2,,12.9,77.5,cylinder,unknown
+cylinder/20261213_155537_390_4.png,cylinder,Cor+Forma 0/1,,20.1,76.9,cylinder,unknown
+plain/20261213_155537_390_5.png,plain,sem ArUco,,40.5,25.8,plain,unknown
+plain/20261213_155537_390_6.png,plain,sem ArUco,,14.1,76.5,plain,unknown
+cube/20261213_155537_909_0.png,cube,ArUco,31,23.1,47.6,unknown,unknown
+cylinder/20261213_155537_909_1.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155537_909_2.png,cylinder,Cor+Forma 15/15,,65.4,21.0,cylinder,cylinder
+plain/20261213_155537_909_3.png,plain,sem ArUco,,40.8,25.5,plain,unknown
+cylinder/20261213_155538_405_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155538_405_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155538_405_2.png,cube,Cor+Forma 3/3,,20.3,46.8,cube,cube
+cylinder/20261213_155538_405_3.png,cylinder,Cor+Forma 1/2,,42.8,78.8,cylinder,unknown
+plain/20261213_155538_405_4.png,plain,sem ArUco,,40.7,25.4,plain,unknown
+cylinder/20261213_155538_920_0.png,cylinder,ArUco,40,81.2,59.5,unknown,unknown
+cylinder/20261213_155538_920_1.png,cylinder,Cor+Forma 15/15,,65.4,21.0,cylinder,cylinder
+cube/20261213_155538_920_2.png,cube,Cor+Forma 9/9,,20.2,47.0,cube,cube
+plain/20261213_155538_920_3.png,plain,sem ArUco,,39.3,26.8,plain,unknown
+cylinder/20261213_155539_454_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155539_454_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155539_454_2.png,cube,Cor+Forma 15/15,,20.2,47.1,cube,cube
+plain/20261213_155539_454_3.png,plain,sem ArUco,,40.7,25.7,plain,unknown
+cylinder/20261213_155539_966_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155539_966_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155539_966_2.png,cube,Cor+Forma 15/15,,20.1,47.0,cube,cube
+plain/20261213_155539_966_3.png,plain,sem ArUco,,40.5,25.9,plain,unknown
+cylinder/20261213_155540_469_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155540_469_1.png,cylinder,Cor+Forma 15/15,,65.4,21.0,cylinder,cylinder
+plain/20261213_155540_469_2.png,plain,sem ArUco,,40.6,25.4,plain,unknown
+cylinder/20261213_155540_994_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155540_994_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+plain/20261213_155540_994_2.png,plain,sem ArUco,,40.5,25.9,plain,unknown
+cylinder/20261213_155541_501_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155541_501_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155541_501_2.png,cube,Cor+Forma 2/2,,26.9,38.4,cube,cube
+plain/20261213_155541_501_3.png,plain,sem ArUco,,40.6,25.8,plain,unknown
+cylinder/20261213_155542_055_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155542_055_1.png,cylinder,Cor+Forma 15/15,,65.4,21.0,cylinder,cylinder
+cube/20261213_155542_055_2.png,cube,Cor+Forma 9/9,,26.9,38.5,cube,cube
+plain/20261213_155542_055_3.png,plain,sem ArUco,,40.7,25.2,plain,unknown
+cylinder/20261213_155542_617_0.png,cylinder,ArUco,40,81.2,59.5,unknown,unknown
+cylinder/20261213_155542_617_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155542_617_2.png,cube,Cor+Forma 15/15,,27.0,38.2,cube,cube
+plain/20261213_155542_617_3.png,plain,sem ArUco,,40.4,25.6,plain,unknown
+cylinder/20261213_155543_141_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155543_141_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+plain/20261213_155543_141_2.png,plain,sem ArUco,,40.7,25.6,plain,unknown
+cylinder/20261213_155543_678_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155543_678_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155543_678_2.png,cube,Cor+Forma 1/1,,26.1,39.7,cube,cube
+plain/20261213_155543_678_3.png,plain,sem ArUco,,40.6,25.7,plain,unknown
+cylinder/20261213_155544_237_0.png,cylinder,ArUco,40,81.1,59.6,unknown,unknown
+cylinder/20261213_155544_237_1.png,cylinder,Cor+Forma 15/15,,65.4,21.1,cylinder,cylinder
+cube/20261213_155544_237_2.png,cube,Cor+Forma 8/8,,26.0,39.9,cube,cube
+plain/20261213_155544_237_3.png,plain,sem ArUco,,40.6,25.3,plain,unknown
+cylinder/20261213_155544_749_0.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155544_749_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cube/20261213_155544_749_2.png,cube,Cor+Forma 14/14,,25.9,39.8,cube,cube
+plain/20261213_155544_749_3.png,plain,sem ArUco,,40.4,25.7,plain,unknown
+cylinder/20261213_155545_256_0.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155545_256_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cube/20261213_155545_256_2.png,cube,Cor+Forma 14/14,,25.9,39.8,cube,cube
+plain/20261213_155545_256_3.png,plain,sem ArUco,,40.6,25.5,plain,unknown
+cylinder/20261213_155545_770_0.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155545_770_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155545_770_2.png,plain,sem ArUco,,40.7,25.3,plain,unknown
+plain/20261213_155545_770_3.png,plain,sem ArUco,,34.5,67.8,plain,unknown
+cylinder/20261213_155546_271_0.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155546_271_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155546_271_2.png,cylinder,Cor+Forma 0/1,,28.5,72.2,cylinder,unknown
+plain/20261213_155546_271_3.png,plain,sem ArUco,,39.2,26.7,plain,unknown
+plain/20261213_155546_271_4.png,plain,sem ArUco,,33.3,68.1,plain,unknown
+plain/20261213_155546_271_5.png,plain,sem ArUco,,41.1,64.8,plain,unknown
+cylinder/20261213_155546_776_0.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155546_776_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155546_776_2.png,plain,sem ArUco,,40.7,25.3,plain,unknown
+plain/20261213_155546_776_3.png,plain,sem ArUco,,41.1,64.6,plain,unknown
+cylinder/20261213_155547_302_0.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155547_302_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155547_302_2.png,plain,sem ArUco,,40.5,25.7,plain,unknown
+plain/20261213_155547_302_3.png,plain,sem ArUco,,38.7,69.2,plain,unknown
+cylinder/20261213_155547_823_0.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155547_823_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155547_823_2.png,plain,sem ArUco,,40.5,25.1,plain,unknown
+plain/20261213_155547_823_3.png,plain,sem ArUco,,29.5,65.1,plain,unknown
+cube/20261213_155548_355_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155548_355_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155548_355_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155548_355_3.png,plain,sem ArUco,,40.6,25.6,plain,unknown
+cube/20261213_155548_876_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155548_876_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155548_876_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155548_876_3.png,cylinder,Cor+Forma 0/1,,23.4,78.8,cylinder,unknown
+plain/20261213_155548_876_4.png,plain,sem ArUco,,40.7,25.4,plain,unknown
+cube/20261213_155549_419_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155549_419_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155549_419_2.png,plain,sem ArUco,,40.6,25.4,plain,unknown
+cube/20261213_155549_991_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155549_991_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155549_991_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155549_991_3.png,plain,sem ArUco,,40.7,25.1,plain,unknown
+cube/20261213_155550_501_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155550_501_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155550_501_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cube/20261213_155551_021_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155551_021_1.png,cylinder,ArUco,40,81.4,59.6,unknown,unknown
+cylinder/20261213_155551_021_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155551_021_3.png,plain,sem ArUco,,39.2,26.9,plain,unknown
+plain/20261213_155551_021_4.png,plain,sem ArUco,,61.8,63.7,plain,unknown
+cube/20261213_155551_535_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155551_535_1.png,cylinder,ArUco,40,81.5,59.5,unknown,unknown
+cylinder/20261213_155551_535_2.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155551_535_3.png,plain,sem ArUco,,40.4,25.4,plain,unknown
+cube/20261213_155552_029_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155552_029_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155552_029_2.png,plain,sem ArUco,,40.7,25.5,plain,unknown
+cube/20261213_155552_538_0.png,cube,ArUco,31,18.0,51.0,unknown,unknown
+cylinder/20261213_155552_538_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155552_538_2.png,plain,sem ArUco,,40.4,25.5,plain,unknown
+cube/20261213_155553_039_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155553_039_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+plain/20261213_155553_039_2.png,plain,sem ArUco,,40.4,25.6,plain,unknown
+cube/20261213_155553_562_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155553_562_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155553_562_2.png,cylinder,Cor+Forma 6/6,,85.8,39.4,cylinder,cylinder
+plain/20261213_155553_562_3.png,plain,sem ArUco,,40.5,25.6,plain,unknown
+plain/20261213_155553_562_4.png,plain,sem ArUco,,63.9,66.9,plain,unknown
+plain/20261213_155553_562_5.png,plain,sem ArUco,,90.7,71.4,plain,unknown
+cube/20261213_155554_068_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155554_068_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155554_068_2.png,cylinder,Cor+Forma 12/12,,85.7,39.4,cylinder,cylinder
+plain/20261213_155554_068_3.png,plain,sem ArUco,,40.6,25.3,plain,unknown
+plain/20261213_155554_068_4.png,plain,sem ArUco,,63.9,66.6,plain,unknown
+plain/20261213_155554_068_5.png,plain,sem ArUco,,91.9,69.1,plain,unknown
+cube/20261213_155554_576_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155554_576_1.png,cylinder,Cor+Forma 15/15,,65.7,20.6,cylinder,cylinder
+cylinder/20261213_155554_576_2.png,cylinder,Cor+Forma 15/15,,85.9,39.3,cylinder,cylinder
+plain/20261213_155554_576_3.png,plain,sem ArUco,,40.5,25.6,plain,unknown
+plain/20261213_155554_576_4.png,plain,sem ArUco,,63.4,64.7,plain,unknown
+plain/20261213_155554_576_5.png,plain,sem ArUco,,92.0,71.3,plain,unknown
+cube/20261213_155555_128_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155555_128_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155555_128_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155555_128_3.png,plain,sem ArUco,,39.1,26.9,plain,unknown
+plain/20261213_155555_128_4.png,plain,sem ArUco,,63.9,64.8,plain,unknown
+plain/20261213_155555_128_5.png,plain,sem ArUco,,91.8,72.0,plain,unknown
+cube/20261213_155555_636_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155555_636_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155555_636_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155555_636_4.png,plain,sem ArUco,,63.6,65.0,plain,unknown
+plain/20261213_155555_636_5.png,plain,sem ArUco,,90.4,72.1,plain,unknown
+cube/20261213_155556_141_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155556_141_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155556_141_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155556_141_3.png,plain,sem ArUco,,39.2,26.7,plain,unknown
+plain/20261213_155556_141_4.png,plain,sem ArUco,,64.0,67.0,plain,unknown
+plain/20261213_155556_141_5.png,plain,sem ArUco,,89.7,72.2,plain,unknown
+cube/20261213_155556_692_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155556_692_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155556_692_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155556_692_3.png,plain,sem ArUco,,40.5,25.7,plain,unknown
+plain/20261213_155556_692_4.png,plain,sem ArUco,,63.8,65.5,plain,unknown
+plain/20261213_155556_692_5.png,plain,sem ArUco,,89.5,71.7,plain,unknown
+cube/20261213_155557_206_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155557_206_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155557_206_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155557_206_3.png,plain,sem ArUco,,39.2,26.9,plain,unknown
+plain/20261213_155557_206_4.png,plain,sem ArUco,,63.5,67.4,plain,unknown
+plain/20261213_155557_206_5.png,plain,sem ArUco,,88.7,71.0,plain,unknown
+cube/20261213_155557_709_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155557_709_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155557_709_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155557_709_3.png,plain,sem ArUco,,40.6,25.5,plain,unknown
+plain/20261213_155557_709_4.png,plain,sem ArUco,,63.6,67.4,plain,unknown
+plain/20261213_155557_709_5.png,plain,sem ArUco,,88.3,69.2,plain,unknown
+cube/20261213_155558_258_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155558_258_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155558_258_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155558_258_3.png,plain,sem ArUco,,39.4,26.1,plain,unknown
+plain/20261213_155558_258_4.png,plain,sem ArUco,,64.0,66.6,plain,unknown
+plain/20261213_155558_258_5.png,plain,sem ArUco,,90.1,67.2,plain,unknown
+cube/20261213_155558_764_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155558_764_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155558_764_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155558_764_3.png,plain,sem ArUco,,39.4,25.6,plain,unknown
+plain/20261213_155558_764_4.png,plain,sem ArUco,,63.5,66.1,plain,unknown
+plain/20261213_155558_764_5.png,plain,sem ArUco,,88.8,69.3,plain,unknown
+cube/20261213_155559_282_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155559_282_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155559_282_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155559_282_3.png,plain,sem ArUco,,39.3,26.7,plain,unknown
+plain/20261213_155559_282_4.png,plain,sem ArUco,,63.5,67.4,plain,unknown
+plain/20261213_155559_282_5.png,plain,sem ArUco,,88.3,69.1,plain,unknown
+cube/20261213_155559_846_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155559_846_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155559_846_2.png,cylinder,Cor+Forma 15/15,,85.8,39.4,cylinder,cylinder
+plain/20261213_155559_846_3.png,plain,sem ArUco,,39.2,26.5,plain,unknown
+cube/20261213_155600_352_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155600_352_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155600_352_2.png,cylinder,Cor+Forma 15/15,,85.8,39.4,cylinder,cylinder
+plain/20261213_155600_352_3.png,plain,sem ArUco,,40.4,25.6,plain,unknown
+plain/20261213_155600_352_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+plain/20261213_155600_352_5.png,plain,sem ArUco,,63.7,67.0,plain,unknown
+cube/20261213_155600_877_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155600_877_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155600_877_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155600_877_3.png,plain,sem ArUco,,40.6,25.4,plain,unknown
+plain/20261213_155600_877_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+plain/20261213_155600_877_5.png,plain,sem ArUco,,63.6,67.2,plain,unknown
+cube/20261213_155601_390_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155601_390_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155601_390_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155601_390_3.png,plain,sem ArUco,,40.6,25.4,plain,unknown
+plain/20261213_155601_390_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+plain/20261213_155601_390_5.png,plain,sem ArUco,,63.6,67.2,plain,unknown
+cube/20261213_155601_896_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155601_896_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155601_896_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155601_896_3.png,plain,sem ArUco,,40.6,25.4,plain,unknown
+plain/20261213_155601_896_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+cube/20261213_155602_414_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155602_414_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155602_414_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cube/20261213_155602_414_3.png,cube,Cor+Forma 1/1,,42.1,56.7,cube,cube
+plain/20261213_155602_414_4.png,plain,sem ArUco,,40.6,25.6,plain,unknown
+plain/20261213_155602_414_5.png,plain,sem ArUco,,40.6,58.0,plain,unknown
+cube/20261213_155602_932_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155602_932_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155602_932_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155602_932_3.png,plain,sem ArUco,,40.5,25.6,plain,unknown
+plain/20261213_155602_932_4.png,plain,sem ArUco,,84.5,63.4,plain,unknown
+cube/20261213_155603_465_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155603_465_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155603_465_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155603_465_3.png,plain,sem ArUco,,40.5,25.5,plain,unknown
+plain/20261213_155603_465_4.png,plain,sem ArUco,,85.1,63.0,plain,unknown
+plain/20261213_155603_465_5.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+cube/20261213_155603_985_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155603_985_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155603_985_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155603_985_3.png,plain,sem ArUco,,40.5,25.5,plain,unknown
+plain/20261213_155603_985_4.png,plain,sem ArUco,,85.0,63.1,plain,unknown
+plain/20261213_155603_985_5.png,plain,sem ArUco,,40.6,58.0,plain,unknown
+cylinder/20261213_155604_473_0.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155604_473_1.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cylinder/20261213_155604_473_2.png,cylinder,Cor+Forma 0/1,,28.4,77.3,cylinder,unknown
+plain/20261213_155604_473_3.png,plain,sem ArUco,,40.6,25.2,plain,unknown
+plain/20261213_155604_473_4.png,plain,sem ArUco,,85.2,63.0,plain,unknown
+plain/20261213_155604_473_5.png,plain,sem ArUco,,40.4,58.5,plain,unknown
+cylinder/20261213_155605_045_0.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155605_045_1.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155605_045_2.png,plain,sem ArUco,,85.8,63.0,plain,unknown
+plain/20261213_155605_045_3.png,plain,sem ArUco,,60.3,76.7,plain,unknown
+cube/20261213_155605_560_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155605_560_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155605_560_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155605_560_3.png,plain,sem ArUco,,85.9,62.9,plain,unknown
+plain/20261213_155605_560_4.png,plain,sem ArUco,,52.3,78.2,plain,unknown
+plain/20261213_155605_560_5.png,plain,sem ArUco,,40.7,57.8,plain,unknown
+cylinder/20261213_155606_064_0.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155606_064_1.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155606_064_2.png,plain,sem ArUco,,85.3,62.8,plain,unknown
+plain/20261213_155606_064_3.png,plain,sem ArUco,,40.6,57.9,plain,unknown
+cube/20261213_155606_633_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155606_633_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155606_633_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155606_633_3.png,plain,sem ArUco,,85.8,63.0,plain,unknown
+plain/20261213_155606_633_4.png,plain,sem ArUco,,40.6,57.9,plain,unknown
+plain/20261213_155606_633_5.png,plain,sem ArUco,,11.0,30.7,plain,unknown
+cube/20261213_155607_154_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155607_154_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155607_154_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155607_154_3.png,plain,sem ArUco,,87.8,67.2,plain,unknown
+plain/20261213_155607_154_4.png,plain,sem ArUco,,40.7,58.1,plain,unknown
+plain/20261213_155607_154_5.png,plain,sem ArUco,,11.1,30.8,plain,unknown
+cube/20261213_155607_693_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155607_693_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155607_693_2.png,cylinder,Cor+Forma 15/15,,85.8,39.4,cylinder,cylinder
+plain/20261213_155607_693_3.png,plain,sem ArUco,,87.6,67.0,plain,unknown
+plain/20261213_155607_693_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+plain/20261213_155607_693_5.png,plain,sem ArUco,,11.1,30.3,plain,unknown
+cube/20261213_155608_226_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155608_226_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155608_226_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cylinder/20261213_155608_226_3.png,cylinder,Cor+Forma 0/1,,79.0,75.9,cylinder,unknown
+plain/20261213_155608_226_4.png,plain,sem ArUco,,40.5,58.0,plain,unknown
+plain/20261213_155608_226_5.png,plain,sem ArUco,,11.3,30.7,plain,unknown
+plain/20261213_155608_226_6.png,plain,sem ArUco,,59.5,74.1,plain,unknown
+cube/20261213_155608_747_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155608_747_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155608_747_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cylinder/20261213_155608_747_3.png,cylinder,Cor+Forma 1/2,,30.5,76.1,cylinder,unknown
+plain/20261213_155608_747_4.png,plain,sem ArUco,,40.5,58.1,plain,unknown
+plain/20261213_155608_747_5.png,plain,sem ArUco,,11.2,30.8,plain,unknown
+plain/20261213_155608_747_6.png,plain,sem ArUco,,58.3,73.6,plain,unknown
+cube/20261213_155609_250_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155609_250_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155609_250_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155609_250_3.png,plain,sem ArUco,,11.1,30.6,plain,unknown
+plain/20261213_155609_250_4.png,plain,sem ArUco,,58.2,73.5,plain,unknown
+cube/20261213_155609_792_0.png,cube,ArUco,31,18.0,51.0,unknown,unknown
+cylinder/20261213_155609_792_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155609_792_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155609_792_3.png,plain,sem ArUco,,11.4,30.1,plain,unknown
+plain/20261213_155609_792_4.png,plain,sem ArUco,,58.1,73.6,plain,unknown
+plain/20261213_155609_792_5.png,plain,sem ArUco,,30.3,68.0,plain,unknown
+cube/20261213_155610_305_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155610_305_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155610_305_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155610_305_3.png,plain,sem ArUco,,11.2,30.7,plain,unknown
+plain/20261213_155610_305_4.png,plain,sem ArUco,,58.1,73.6,plain,unknown
+plain/20261213_155610_305_5.png,plain,sem ArUco,,25.3,69.8,plain,unknown
+cube/20261213_155610_807_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155610_807_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155610_807_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155610_807_3.png,plain,sem ArUco,,11.0,30.7,plain,unknown
+plain/20261213_155610_807_4.png,plain,sem ArUco,,58.2,73.6,plain,unknown
+plain/20261213_155610_807_5.png,plain,sem ArUco,,31.6,66.5,plain,unknown
+cube/20261213_155611_308_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155611_308_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155611_308_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155611_308_3.png,plain,sem ArUco,,11.2,30.6,plain,unknown
+plain/20261213_155611_308_4.png,plain,sem ArUco,,58.2,73.6,plain,unknown
+plain/20261213_155611_308_5.png,plain,sem ArUco,,31.5,66.9,plain,unknown
+cube/20261213_155611_832_0.png,cube,ArUco,31,17.9,51.0,unknown,unknown
+cylinder/20261213_155611_832_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155611_832_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155611_832_3.png,plain,sem ArUco,,11.3,30.3,plain,unknown
+plain/20261213_155611_832_4.png,plain,sem ArUco,,58.2,73.6,plain,unknown
+cylinder/20261213_155612_303_0.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155612_303_1.png,cylinder,Cor+Forma 15/15,,85.8,39.4,cylinder,cylinder
+plain/20261213_155612_303_2.png,plain,sem ArUco,,11.0,30.7,plain,unknown
+plain/20261213_155612_303_3.png,plain,sem ArUco,,58.3,73.5,plain,unknown
+cube/20261213_155612_920_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155612_920_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155612_920_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cube/20261213_155612_920_3.png,cube,Cor+Forma 2/3,,40.3,8.9,cube,cube
+cylinder/20261213_155612_920_4.png,cylinder,Cor+Forma 0/1,,40.7,59.7,cylinder,unknown
+plain/20261213_155612_920_5.png,plain,sem ArUco,,11.1,30.6,plain,unknown
+plain/20261213_155612_920_6.png,plain,sem ArUco,,58.2,73.6,plain,unknown
+cube/20261213_155613_436_0.png,cube,ArUco,31,18.0,50.8,unknown,unknown
+cylinder/20261213_155613_436_1.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cylinder/20261213_155613_436_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155613_436_3.png,plain,sem ArUco,,11.1,30.7,plain,unknown
+plain/20261213_155613_436_4.png,plain,sem ArUco,,58.0,73.5,plain,unknown
+plain/20261213_155613_436_5.png,plain,sem ArUco,,43.6,8.6,plain,unknown
+cube/20261213_155614_001_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155614_001_1.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cylinder/20261213_155614_001_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155614_001_3.png,plain,sem ArUco,,11.6,30.6,plain,unknown
+plain/20261213_155614_001_4.png,plain,sem ArUco,,58.2,73.4,plain,unknown
+plain/20261213_155614_001_5.png,plain,sem ArUco,,43.5,8.5,plain,unknown
+cube/20261213_155614_525_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155614_525_1.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cylinder/20261213_155614_525_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155614_525_3.png,plain,sem ArUco,,11.9,30.4,plain,unknown
+plain/20261213_155614_525_4.png,plain,sem ArUco,,58.4,73.3,plain,unknown
+plain/20261213_155614_525_5.png,plain,sem ArUco,,43.6,8.5,plain,unknown
+cube/20261213_155615_064_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155615_064_1.png,cylinder,Cor+Forma 15/15,,65.6,20.8,cylinder,cylinder
+cylinder/20261213_155615_064_2.png,cylinder,Cor+Forma 15/15,,85.8,39.4,cylinder,cylinder
+cube/20261213_155615_064_3.png,cube,Cor+Forma 2/3,,44.8,7.2,cube,cube
+plain/20261213_155615_064_4.png,plain,sem ArUco,,12.1,30.6,plain,unknown
+plain/20261213_155615_064_5.png,plain,sem ArUco,,58.2,73.6,plain,unknown
+plain/20261213_155615_064_6.png,plain,sem ArUco,,43.8,8.3,plain,unknown
+cube/20261213_155615_599_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155615_599_1.png,cylinder,Cor+Forma 15/15,,65.5,20.9,cylinder,cylinder
+cylinder/20261213_155615_599_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cube/20261213_155615_599_3.png,cube,Cor+Forma 5/6,,44.7,7.0,cube,cube
+plain/20261213_155615_599_4.png,plain,sem ArUco,,12.1,30.5,plain,unknown
+plain/20261213_155615_599_5.png,plain,sem ArUco,,57.4,73.4,plain,unknown
+cube/20261213_155616_137_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155616_137_1.png,cylinder,Cor+Forma 15/15,,65.5,20.8,cylinder,cylinder
+cylinder/20261213_155616_137_2.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+cube/20261213_155616_137_3.png,cube,Cor+Forma 8/9,,44.5,6.0,cube,cube
+plain/20261213_155616_137_4.png,plain,sem ArUco,,11.8,30.2,plain,unknown
+plain/20261213_155616_137_5.png,plain,sem ArUco,,58.4,73.2,plain,unknown
+cube/20261213_155616_689_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155616_689_1.png,cylinder,Cor+Forma 15/15,,65.5,20.7,cylinder,cylinder
+cylinder/20261213_155616_689_2.png,cylinder,Cor+Forma 15/15,,85.6,39.3,cylinder,cylinder
+cube/20261213_155616_689_3.png,cube,Cor+Forma 14/15,,44.7,6.7,cube,cube
+plain/20261213_155616_689_4.png,plain,sem ArUco,,12.0,30.5,plain,unknown
+plain/20261213_155616_689_5.png,plain,sem ArUco,,58.9,73.1,plain,unknown
+plain/20261213_155616_689_6.png,plain,sem ArUco,,89.3,66.9,plain,unknown
+cube/20261213_155617_224_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+cylinder/20261213_155617_224_1.png,cylinder,Cor+Forma 15/15,,65.5,20.7,cylinder,cylinder
+cylinder/20261213_155617_224_2.png,cylinder,Cor+Forma 15/15,,85.6,39.3,cylinder,cylinder
+cube/20261213_155617_224_3.png,cube,Cor+Forma 15/15,,44.6,7.0,cube,cube
+plain/20261213_155617_224_4.png,plain,sem ArUco,,11.8,30.2,plain,unknown
+plain/20261213_155617_224_5.png,plain,sem ArUco,,58.4,73.0,plain,unknown
+plain/20261213_155617_224_6.png,plain,sem ArUco,,92.4,66.7,plain,unknown
+cube/20261213_155617_766_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155617_766_1.png,cylinder,Cor+Forma 15/15,,65.5,20.7,cylinder,cylinder
+cylinder/20261213_155617_766_2.png,cylinder,Cor+Forma 15/15,,85.6,39.3,cylinder,cylinder
+cube/20261213_155617_766_3.png,cube,Cor+Forma 15/15,,44.8,7.2,cube,cube
+plain/20261213_155617_766_4.png,plain,sem ArUco,,12.1,30.3,plain,unknown
+plain/20261213_155617_766_5.png,plain,sem ArUco,,58.4,72.9,plain,unknown
+cube/20261213_155618_285_0.png,cube,ArUco,31,18.0,50.8,unknown,unknown
+cylinder/20261213_155618_285_1.png,cylinder,Cor+Forma 15/15,,65.4,20.7,cylinder,cylinder
+cylinder/20261213_155618_285_2.png,cylinder,Cor+Forma 15/15,,85.6,39.3,cylinder,cylinder
+plain/20261213_155618_285_3.png,plain,sem ArUco,,12.2,30.5,plain,unknown
+plain/20261213_155618_285_4.png,plain,sem ArUco,,58.1,72.7,plain,unknown
+cube/20261213_155618_796_0.png,cube,ArUco,31,18.0,50.8,unknown,unknown
+cylinder/20261213_155618_796_1.png,cylinder,Cor+Forma 15/15,,65.4,20.7,cylinder,cylinder
+cylinder/20261213_155618_796_2.png,cylinder,Cor+Forma 15/15,,85.6,39.3,cylinder,cylinder
+plain/20261213_155618_796_3.png,plain,sem ArUco,,12.4,30.4,plain,unknown
+plain/20261213_155618_796_4.png,plain,sem ArUco,,58.1,72.6,plain,unknown
+plain/20261213_155618_796_5.png,plain,sem ArUco,,43.6,8.8,plain,unknown
+cube/20261213_155619_313_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155619_313_1.png,cylinder,Cor+Forma 15/15,,65.4,20.7,cylinder,cylinder
+cylinder/20261213_155619_313_2.png,cylinder,Cor+Forma 15/15,,85.7,39.3,cylinder,cylinder
+plain/20261213_155619_313_3.png,plain,sem ArUco,,12.1,30.0,plain,unknown
+plain/20261213_155619_313_4.png,plain,sem ArUco,,58.1,72.6,plain,unknown
+plain/20261213_155619_313_5.png,plain,sem ArUco,,43.5,8.7,plain,unknown
+cube/20261213_155619_834_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155619_834_1.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155619_834_2.png,plain,sem ArUco,,11.9,29.9,plain,unknown
+plain/20261213_155619_834_3.png,plain,sem ArUco,,58.0,72.7,plain,unknown
+plain/20261213_155619_834_4.png,plain,sem ArUco,,43.8,8.4,plain,unknown
+cube/20261213_155620_348_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155620_348_1.png,cylinder,Cor+Forma 15/15,,85.7,39.4,cylinder,cylinder
+plain/20261213_155620_348_2.png,plain,sem ArUco,,12.0,29.9,plain,unknown
+plain/20261213_155620_348_3.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155620_348_4.png,plain,sem ArUco,,45.9,8.0,plain,unknown
+cube/20261213_155620_861_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155620_861_1.png,cylinder,Cor+Forma 0/2,,85.3,33.0,cylinder,unknown
+plain/20261213_155620_861_2.png,plain,sem ArUco,,12.4,30.4,plain,unknown
+plain/20261213_155620_861_3.png,plain,sem ArUco,,58.1,72.5,plain,unknown
+plain/20261213_155620_861_4.png,plain,sem ArUco,,45.4,7.6,plain,unknown
+cube/20261213_155621_366_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155621_366_1.png,cylinder,Cor+Forma 0/8,,85.4,33.0,cylinder,unknown
+plain/20261213_155621_366_2.png,plain,sem ArUco,,12.1,30.4,plain,unknown
+plain/20261213_155621_366_3.png,plain,sem ArUco,,58.1,72.6,plain,unknown
+plain/20261213_155621_366_4.png,plain,sem ArUco,,45.4,7.3,plain,unknown
+plain/20261213_155621_366_5.png,plain,sem ArUco,,96.3,1.7,plain,unknown
+cube/20261213_155621_883_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155621_883_1.png,cylinder,Cor+Forma 0/14,,85.4,33.0,cylinder,unknown
+plain/20261213_155621_883_2.png,plain,sem ArUco,,12.3,30.2,plain,unknown
+plain/20261213_155621_883_3.png,plain,sem ArUco,,58.0,72.6,plain,unknown
+plain/20261213_155621_883_4.png,plain,sem ArUco,,45.5,7.6,plain,unknown
+plain/20261213_155621_883_5.png,plain,sem ArUco,,96.4,1.7,plain,unknown
+cube/20261213_155622_405_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+cylinder/20261213_155622_405_1.png,cylinder,Cor+Forma 0/15,,85.4,33.0,cylinder,unknown
+plain/20261213_155622_405_2.png,plain,sem ArUco,,12.3,30.4,plain,unknown
+plain/20261213_155622_405_3.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155622_405_4.png,plain,sem ArUco,,51.9,9.6,plain,unknown
+cube/20261213_155622_942_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+plain/20261213_155622_942_1.png,plain,sem ArUco,,12.4,30.4,plain,unknown
+plain/20261213_155622_942_2.png,plain,sem ArUco,,57.9,72.5,plain,unknown
+cube/20261213_155623_500_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+plain/20261213_155623_500_1.png,plain,sem ArUco,,12.3,30.3,plain,unknown
+plain/20261213_155623_500_2.png,plain,sem ArUco,,57.8,72.6,plain,unknown
+plain/20261213_155623_500_3.png,plain,sem ArUco,,78.6,33.1,plain,unknown
+cube/20261213_155624_024_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155624_024_1.png,plain,sem ArUco,,12.1,29.9,plain,unknown
+plain/20261213_155624_024_2.png,plain,sem ArUco,,58.2,72.6,plain,unknown
+plain/20261213_155624_024_3.png,plain,sem ArUco,,78.8,33.1,plain,unknown
+cube/20261213_155624_530_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155624_530_1.png,plain,sem ArUco,,12.5,30.3,plain,unknown
+plain/20261213_155624_530_2.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155624_530_3.png,plain,sem ArUco,,78.6,33.2,plain,unknown
+cube/20261213_155625_086_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155625_086_1.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155625_086_2.png,plain,sem ArUco,,78.6,33.1,plain,unknown
+cube/20261213_155625_612_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155625_612_1.png,plain,sem ArUco,,58.0,72.8,plain,unknown
+plain/20261213_155625_612_2.png,plain,sem ArUco,,78.6,33.1,plain,unknown
+cube/20261213_155626_124_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+plain/20261213_155626_124_1.png,plain,sem ArUco,,58.0,72.4,plain,unknown
+cube/20261213_155626_635_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155626_635_1.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155626_635_2.png,plain,sem ArUco,,94.9,1.7,plain,unknown
+cube/20261213_155627_141_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155627_141_1.png,plain,sem ArUco,,58.0,72.6,plain,unknown
+plain/20261213_155627_141_2.png,plain,sem ArUco,,93.9,1.6,plain,unknown
+cube/20261213_155627_641_0.png,cube,ArUco,31,18.0,50.9,unknown,unknown
+plain/20261213_155627_641_1.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155627_641_2.png,plain,sem ArUco,,94.2,1.6,plain,unknown
+cube/20261213_155628_191_0.png,cube,ArUco,31,18.1,50.8,unknown,unknown
+plain/20261213_155628_191_1.png,plain,sem ArUco,,58.0,72.4,plain,unknown
+plain/20261213_155628_191_2.png,plain,sem ArUco,,95.1,1.7,plain,unknown
+cube/20261213_155628_714_0.png,cube,ArUco,31,18.3,50.5,unknown,unknown
+plain/20261213_155628_714_1.png,plain,sem ArUco,,58.1,72.8,plain,unknown
+plain/20261213_155629_226_0.png,plain,sem ArUco,,57.9,72.5,plain,unknown
+plain/20261213_155629_727_0.png,plain,sem ArUco,,58.1,72.8,plain,unknown
+cube/20261213_155630_290_0.png,cube,Cor+Forma 5/5,,25.1,39.1,cube,cube
+plain/20261213_155630_290_1.png,plain,sem ArUco,,58.1,72.6,plain,unknown
+cube/20261213_155630_853_0.png,cube,Cor+Forma 12/12,,25.0,39.1,cube,cube
+plain/20261213_155630_853_1.png,plain,sem ArUco,,58.1,72.7,plain,unknown
+plain/20261213_155630_853_2.png,plain,sem ArUco,,94.2,1.5,plain,unknown
+cube/20261213_155631_398_0.png,cube,Cor+Forma 15/15,,25.2,39.1,cube,cube
+plain/20261213_155631_398_1.png,plain,sem ArUco,,58.0,72.9,plain,unknown
+cube/20261213_155631_899_0.png,cube,Cor+Forma 15/15,,25.1,39.0,cube,cube
+plain/20261213_155631_899_1.png,plain,sem ArUco,,57.9,72.7,plain,unknown
+cube/20261213_155632_414_0.png,cube,Cor+Forma 15/15,,25.2,39.1,cube,cube
+plain/20261213_155632_414_1.png,plain,sem ArUco,,58.0,72.7,plain,unknown
+plain/20261213_155632_414_2.png,plain,sem ArUco,,64.2,5.1,plain,unknown
+cube/20261213_155632_924_0.png,cube,Cor+Forma 15/15,,25.1,39.1,cube,cube
+plain/20261213_155632_924_1.png,plain,sem ArUco,,58.0,72.5,plain,unknown
+plain/20261213_155632_924_2.png,plain,sem ArUco,,53.2,5.5,plain,unknown
+cube/20261213_155633_428_0.png,cube,Cor+Forma 15/15,,25.1,39.0,cube,cube
+plain/20261213_155633_428_1.png,plain,sem ArUco,,58.1,72.5,plain,unknown
+plain/20261213_155633_428_2.png,plain,sem ArUco,,54.0,5.8,plain,unknown
+cube/20261213_155633_934_0.png,cube,Cor+Forma 15/15,,25.2,39.0,cube,cube
+plain/20261213_155633_934_1.png,plain,sem ArUco,,58.1,72.5,plain,unknown
+plain/20261213_155633_934_2.png,plain,sem ArUco,,47.7,5.7,plain,unknown
+cube/20261213_155634_439_0.png,cube,Cor+Forma 15/15,,24.7,39.2,cube,cube
+plain/20261213_155634_439_1.png,plain,sem ArUco,,58.7,72.5,plain,unknown
+plain/20261213_155634_439_2.png,plain,sem ArUco,,40.5,8.8,plain,unknown
+cube/20261213_155635_129_0.png,cube,Cor+Forma 1/1,,24.9,39.2,cube,cube
+cube/20261213_155635_631_0.png,cube,Cor+Forma 7/7,,25.3,39.1,cube,cube
+cube/20261213_155636_171_0.png,cube,Cor+Forma 13/13,,25.2,39.1,cube,cube
+cube/20261213_155636_682_0.png,cube,Cor+Forma 15/15,,25.3,39.2,cube,cube
+cube/20261213_155637_246_0.png,cube,Cor+Forma 15/15,,24.9,39.2,cube,cube
+cube/20261213_155637_784_0.png,cube,Cor+Forma 15/15,,25.9,39.3,cube,cube
+cube/20261213_155638_321_0.png,cube,Cor+Forma 2/2,,25.7,39.6,cube,cube
+plain/20261213_155638_321_1.png,plain,sem ArUco,,78.6,33.2,plain,unknown
+plain/20261213_155638_321_2.png,plain,sem ArUco,,25.3,39.9,plain,unknown
+cube/20261213_155638_833_0.png,cube,Cor+Forma 5/5,,25.5,39.5,cube,cube
+cube/20261213_155639_338_0.png,cube,Cor+Forma 8/8,,25.7,39.1,cube,cube
+cube/20261213_155639_902_0.png,cube,Cor+Forma 15/15,,26.0,39.3,cube,cube
+plain/20261213_155639_902_1.png,plain,sem ArUco,,61.9,12.0,plain,unknown
+cube/20261213_155640_458_0.png,cube,Cor+Forma 15/15,,25.2,39.1,cube,cube
+plain/20261213_155640_458_1.png,plain,sem ArUco,,62.0,12.4,plain,unknown
+cube/20261213_155640_965_0.png,cube,Cor+Forma 15/15,,25.3,39.1,cube,cube
+plain/20261213_155640_965_1.png,plain,sem ArUco,,62.1,12.5,plain,unknown
+cube/20261213_155641_479_0.png,cube,Cor+Forma 15/15,,25.3,39.1,cube,cube
+plain/20261213_155641_479_1.png,plain,sem ArUco,,62.1,12.4,plain,unknown
+cube/20261213_155641_994_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155641_994_1.png,plain,sem ArUco,,62.0,12.4,plain,unknown
+cube/20261213_155642_552_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155642_552_1.png,plain,sem ArUco,,62.1,12.3,plain,unknown
+cube/20261213_155643_093_0.png,cube,Cor+Forma 15/15,,25.4,39.0,cube,cube
+plain/20261213_155643_093_1.png,plain,sem ArUco,,62.0,12.5,plain,unknown
+cube/20261213_155643_653_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155643_653_1.png,plain,sem ArUco,,64.9,8.0,plain,unknown
+cube/20261213_155644_172_0.png,cube,Cor+Forma 15/15,,25.5,39.2,cube,cube
+plain/20261213_155644_172_1.png,plain,sem ArUco,,52.7,13.6,plain,unknown
+cube/20261213_155644_723_0.png,cube,Cor+Forma 15/15,,25.5,39.3,cube,cube
+plain/20261213_155644_723_1.png,plain,sem ArUco,,47.3,21.1,plain,unknown
+cube/20261213_155645_276_0.png,cube,Cor+Forma 15/15,,25.4,39.2,cube,cube
+plain/20261213_155645_276_1.png,plain,sem ArUco,,47.1,21.3,plain,unknown
+cube/20261213_155645_793_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155645_793_1.png,plain,sem ArUco,,47.2,21.3,plain,unknown
+cube/20261213_155646_337_0.png,cube,Cor+Forma 15/15,,25.4,39.2,cube,cube
+plain/20261213_155646_337_1.png,plain,sem ArUco,,47.2,21.5,plain,unknown
+cube/20261213_155646_846_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155646_846_1.png,plain,sem ArUco,,46.6,22.6,plain,unknown
+cube/20261213_155647_394_0.png,cube,Cor+Forma 15/15,,25.5,39.2,cube,cube
+plain/20261213_155647_394_1.png,plain,sem ArUco,,47.1,21.6,plain,unknown
+cube/20261213_155647_903_0.png,cube,Cor+Forma 15/15,,25.4,39.2,cube,cube
+plain/20261213_155647_903_1.png,plain,sem ArUco,,47.1,21.3,plain,unknown
+plain/20261213_155647_903_2.png,plain,sem ArUco,,50.3,13.4,plain,unknown
+cube/20261213_155648_399_0.png,cube,Cor+Forma 15/15,,25.4,39.1,cube,cube
+plain/20261213_155648_399_1.png,plain,sem ArUco,,47.3,12.6,plain,unknown
+cube/20261213_155648_977_0.png,cube,Cor+Forma 15/15,,25.4,39.2,cube,cube
+plain/20261213_155648_977_1.png,plain,sem ArUco,,14.5,8.4,plain,unknown
+cube/20261213_155649_510_0.png,cube,Cor+Forma 15/15,,25.5,39.2,cube,cube
+plain/20261213_155649_510_1.png,plain,sem ArUco,,9.2,12.1,plain,unknown
+cube/20261213_155650_016_0.png,cube,Cor+Forma 15/15,,25.1,39.2,cube,cube
+plain/20261213_155650_016_1.png,plain,sem ArUco,,9.1,12.0,plain,unknown
+cube/20261213_155650_490_0.png,cube,Cor+Forma 15/15,,25.2,39.5,cube,cube
+cylinder/20261213_155650_490_1.png,cylinder,Cor+Forma 0/1,,7.7,8.4,cylinder,unknown
+plain/20261213_155650_490_2.png,plain,sem ArUco,,7.1,9.5,plain,unknown
+cube/20261213_155651_584_0.png,cube,Cor+Forma 1/1,,6.6,41.5,cube,cube
+cube/20261213_155652_145_0.png,cube,Cor+Forma 5/5,,6.2,41.4,cube,cube
+plain/20261213_155652_145_1.png,plain,sem ArUco,,8.9,12.3,plain,unknown
+cube/20261213_155652_644_0.png,cube,Cor+Forma 10/10,,6.4,41.4,cube,cube
+plain/20261213_155652_644_1.png,plain,sem ArUco,,8.8,12.4,plain,unknown
+cube/20261213_155653_158_0.png,cube,Cor+Forma 12/12,,7.0,41.2,cube,cube
+plain/20261213_155653_158_1.png,plain,sem ArUco,,6.1,13.7,plain,unknown
+plain/20261213_155653_750_0.png,plain,sem ArUco,,9.1,12.5,plain,unknown
+plain/20261213_155654_264_0.png,plain,sem ArUco,,9.1,12.5,plain,unknown
+plain/20261213_155654_838_0.png,plain,sem ArUco,,10.4,12.1,plain,unknown
+plain/20261213_155654_838_1.png,plain,sem ArUco,,68.3,57.0,plain,unknown
+plain/20261213_155655_367_0.png,plain,sem ArUco,,9.7,12.2,plain,unknown
+plain/20261213_155655_367_1.png,plain,sem ArUco,,68.1,56.8,plain,unknown
+plain/20261213_155655_367_2.png,plain,sem ArUco,,47.2,2.3,plain,unknown
+plain/20261213_155655_928_0.png,plain,sem ArUco,,8.7,12.4,plain,unknown
+plain/20261213_155655_928_1.png,plain,sem ArUco,,68.2,56.9,plain,unknown
+plain/20261213_155656_468_0.png,plain,sem ArUco,,9.0,12.2,plain,unknown
+plain/20261213_155656_468_1.png,plain,sem ArUco,,68.2,56.7,plain,unknown
+plain/20261213_155657_004_0.png,plain,sem ArUco,,8.9,12.2,plain,unknown
+plain/20261213_155657_004_1.png,plain,sem ArUco,,68.2,56.7,plain,unknown
+plain/20261213_155657_553_0.png,plain,sem ArUco,,8.8,12.4,plain,unknown
+plain/20261213_155657_553_1.png,plain,sem ArUco,,68.2,56.9,plain,unknown
+plain/20261213_155658_108_0.png,plain,sem ArUco,,8.8,12.4,plain,unknown
+plain/20261213_155658_108_1.png,plain,sem ArUco,,68.3,57.1,plain,unknown
+plain/20261213_155658_108_2.png,plain,sem ArUco,,97.1,9.0,plain,unknown
+plain/20261213_155658_646_0.png,plain,sem ArUco,,8.8,12.4,plain,unknown
+plain/20261213_155658_646_1.png,plain,sem ArUco,,68.7,57.3,plain,unknown
+plain/20261213_155659_186_0.png,plain,sem ArUco,,8.9,12.4,plain,unknown
+plain/20261213_155659_186_1.png,plain,sem ArUco,,68.3,57.3,plain,unknown
+plain/20261213_155659_186_2.png,plain,sem ArUco,,98.1,65.7,plain,unknown
+plain/20261213_155659_721_0.png,plain,sem ArUco,,8.7,12.5,plain,unknown
+plain/20261213_155659_721_1.png,plain,sem ArUco,,68.0,57.5,plain,unknown
+plain/20261213_155700_283_0.png,plain,sem ArUco,,8.4,13.0,plain,unknown
+plain/20261213_155700_283_1.png,plain,sem ArUco,,70.5,58.6,plain,unknown
+plain/20261213_155700_762_0.png,plain,sem ArUco,,8.9,12.5,plain,unknown
+plain/20261213_155700_762_1.png,plain,sem ArUco,,68.1,57.5,plain,unknown
+plain/20261213_155701_312_0.png,plain,sem ArUco,,8.8,12.5,plain,unknown
+plain/20261213_155701_312_1.png,plain,sem ArUco,,68.2,57.3,plain,unknown
+cylinder/20261213_155701_861_0.png,cylinder,Cor+Forma 0/2,,68.2,76.9,cylinder,unknown
+plain/20261213_155701_861_1.png,plain,sem ArUco,,8.8,12.2,plain,unknown
+plain/20261213_155701_861_2.png,plain,sem ArUco,,69.0,57.5,plain,unknown
+plain/20261213_155702_317_0.png,plain,sem ArUco,,8.8,12.2,plain,unknown
+plain/20261213_155702_864_0.png,plain,sem ArUco,,8.7,12.4,plain,unknown
+plain/20261213_155703_373_0.png,plain,sem ArUco,,8.9,11.9,plain,unknown
+plain/20261213_155703_373_1.png,plain,sem ArUco,,68.1,57.3,plain,unknown
+plain/20261213_155703_373_2.png,plain,sem ArUco,,58.0,78.5,plain,unknown
+plain/20261213_155703_932_0.png,plain,sem ArUco,,9.0,11.7,plain,unknown
+plain/20261213_155703_932_1.png,plain,sem ArUco,,68.2,57.2,plain,unknown
+plain/20261213_155703_932_2.png,plain,sem ArUco,,52.4,78.7,plain,unknown
+plain/20261213_155704_479_0.png,plain,sem ArUco,,8.9,11.9,plain,unknown
+plain/20261213_155704_479_1.png,plain,sem ArUco,,68.1,57.2,plain,unknown
+plain/20261213_155704_479_2.png,plain,sem ArUco,,49.9,78.2,plain,unknown
+plain/20261213_155705_022_0.png,plain,sem ArUco,,9.0,11.8,plain,unknown
+plain/20261213_155705_022_1.png,plain,sem ArUco,,68.2,57.2,plain,unknown
+plain/20261213_155705_022_2.png,plain,sem ArUco,,48.3,78.3,plain,unknown
+plain/20261213_155705_582_0.png,plain,sem ArUco,,8.4,14.0,plain,unknown
+plain/20261213_155705_582_1.png,plain,sem ArUco,,68.1,57.1,plain,unknown
+plain/20261213_155705_582_2.png,plain,sem ArUco,,49.3,78.6,plain,unknown
+plain/20261213_155706_108_0.png,plain,sem ArUco,,9.0,12.2,plain,unknown
+plain/20261213_155706_108_1.png,plain,sem ArUco,,68.2,57.1,plain,unknown
+plain/20261213_155706_656_0.png,plain,sem ArUco,,8.9,12.0,plain,unknown
+plain/20261213_155706_656_1.png,plain,sem ArUco,,68.1,57.2,plain,unknown
+plain/20261213_155707_160_0.png,plain,sem ArUco,,8.5,12.8,plain,unknown
+plain/20261213_155707_160_1.png,plain,sem ArUco,,68.2,57.2,plain,unknown
+plain/20261213_155707_705_0.png,plain,sem ArUco,,8.3,14.2,plain,unknown
+plain/20261213_155707_705_1.png,plain,sem ArUco,,68.2,57.1,plain,unknown
+plain/20261213_155708_231_0.png,plain,sem ArUco,,8.6,12.8,plain,unknown
+plain/20261213_155708_231_1.png,plain,sem ArUco,,68.1,57.1,plain,unknown
+plain/20261213_155708_783_0.png,plain,sem ArUco,,8.9,11.8,plain,unknown
+plain/20261213_155708_783_1.png,plain,sem ArUco,,68.2,57.1,plain,unknown
+plain/20261213_155709_358_0.png,plain,sem ArUco,,8.8,11.7,plain,unknown
+plain/20261213_155709_878_0.png,plain,sem ArUco,,8.4,12.3,plain,unknown
+cube/20261213_155710_413_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+plain/20261213_155710_413_1.png,plain,sem ArUco,,8.8,11.8,plain,unknown
+cube/20261213_155710_907_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+plain/20261213_155710_907_1.png,plain,sem ArUco,,8.1,13.8,plain,unknown
+plain/20261213_155710_907_2.png,plain,sem ArUco,,58.5,70.1,plain,unknown
+cube/20261213_155711_454_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+plain/20261213_155711_454_1.png,plain,sem ArUco,,8.2,13.9,plain,unknown
+plain/20261213_155711_454_2.png,plain,sem ArUco,,52.3,78.7,plain,unknown
+cube/20261213_155711_968_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+plain/20261213_155711_968_1.png,plain,sem ArUco,,8.5,12.4,plain,unknown
+cube/20261213_155712_495_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155712_495_1.png,cube,Cor+Forma 5/5,,30.9,38.9,cube,cube
+plain/20261213_155712_495_2.png,plain,sem ArUco,,8.8,11.7,plain,unknown
+plain/20261213_155712_495_3.png,plain,sem ArUco,,50.7,78.8,plain,unknown
+cube/20261213_155713_018_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cube/20261213_155713_018_1.png,cube,Cor+Forma 12/12,,30.9,38.8,cube,cube
+plain/20261213_155713_018_2.png,plain,sem ArUco,,8.8,11.9,plain,unknown
+plain/20261213_155713_018_3.png,plain,sem ArUco,,52.8,78.6,plain,unknown
+cube/20261213_155713_543_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155713_543_1.png,cube,Cor+Forma 15/15,,31.0,38.9,cube,cube
+plain/20261213_155713_543_2.png,plain,sem ArUco,,8.2,13.9,plain,unknown
+plain/20261213_155713_543_3.png,plain,sem ArUco,,55.7,78.6,plain,unknown
+cube/20261213_155714_075_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cube/20261213_155714_075_1.png,cube,Cor+Forma 15/15,,31.0,38.8,cube,cube
+cylinder/20261213_155714_075_2.png,cylinder,Cor+Forma 1/1,,56.6,38.7,cylinder,cylinder
+plain/20261213_155714_075_3.png,plain,sem ArUco,,8.8,11.7,plain,unknown
+plain/20261213_155714_075_4.png,plain,sem ArUco,,80.0,20.5,plain,unknown
+cube/20261213_155714_602_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cube/20261213_155714_602_1.png,cube,Cor+Forma 15/15,,31.1,38.8,cube,cube
+cylinder/20261213_155714_602_2.png,cylinder,Cor+Forma 8/8,,56.6,38.7,cylinder,cylinder
+plain/20261213_155714_602_3.png,plain,sem ArUco,,8.1,13.9,plain,unknown
+plain/20261213_155714_602_4.png,plain,sem ArUco,,79.5,22.0,plain,unknown
+plain/20261213_155714_602_5.png,plain,sem ArUco,,51.7,76.7,plain,unknown
+cube/20261213_155715_160_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155715_160_1.png,cube,Cor+Forma 15/15,,31.0,38.8,cube,cube
+cylinder/20261213_155715_160_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+plain/20261213_155715_160_3.png,plain,sem ArUco,,8.9,11.9,plain,unknown
+plain/20261213_155715_160_4.png,plain,sem ArUco,,80.0,20.7,plain,unknown
+plain/20261213_155715_160_5.png,plain,sem ArUco,,53.6,75.0,plain,unknown
+cube/20261213_155715_708_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cube/20261213_155715_708_1.png,cube,Cor+Forma 15/15,,30.8,39.0,cube,cube
+cylinder/20261213_155715_708_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155715_708_3.png,plain,sem ArUco,,8.8,12.1,plain,unknown
+plain/20261213_155715_708_4.png,plain,sem ArUco,,80.0,21.1,plain,unknown
+cube/20261213_155716_259_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155716_259_1.png,cube,Cor+Forma 15/15,,30.7,38.9,cube,cube
+cylinder/20261213_155716_259_2.png,cylinder,Cor+Forma 15/15,,56.5,38.8,cylinder,cylinder
+plain/20261213_155716_259_3.png,plain,sem ArUco,,8.8,11.8,plain,unknown
+plain/20261213_155716_259_4.png,plain,sem ArUco,,75.6,16.2,plain,unknown
+cube/20261213_155716_792_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155716_792_1.png,cube,Cor+Forma 15/15,,30.7,38.9,cube,cube
+cylinder/20261213_155716_792_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+uncertain/20261213_155716_792_3.png,uncertain,Cor+Forma 1/5,,75.3,59.1,cylinder,cube
+cylinder/20261213_155716_792_4.png,cylinder,Cor+Forma 0/1,,78.1,70.6,cylinder,unknown
+plain/20261213_155716_792_5.png,plain,sem ArUco,,8.8,11.8,plain,unknown
+plain/20261213_155716_792_6.png,plain,sem ArUco,,75.6,16.3,plain,unknown
+cube/20261213_155717_335_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cube/20261213_155717_335_1.png,cube,Cor+Forma 15/15,,30.8,38.9,cube,cube
+cylinder/20261213_155717_335_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cylinder/20261213_155717_335_3.png,cylinder,Cor+Forma 8/12,,75.3,59.0,cylinder,cylinder
+plain/20261213_155717_335_4.png,plain,sem ArUco,,8.7,11.8,plain,unknown
+plain/20261213_155717_335_5.png,plain,sem ArUco,,75.7,16.4,plain,unknown
+cube/20261213_155717_874_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cube/20261213_155717_874_1.png,cube,Cor+Forma 15/15,,30.9,38.9,cube,cube
+cylinder/20261213_155717_874_2.png,cylinder,Cor+Forma 15/15,,56.6,38.8,cylinder,cylinder
+cylinder/20261213_155717_874_3.png,cylinder,Cor+Forma 10/14,,75.3,59.0,cylinder,cylinder
+cylinder/20261213_155717_874_4.png,cylinder,Cor+Forma 0/1,,53.9,76.2,cylinder,unknown
+cylinder/20261213_155717_874_5.png,cylinder,Cor+Forma 0/1,,61.9,72.5,cylinder,unknown
+cylinder/20261213_155717_874_6.png,cylinder,Cor+Forma 0/1,,72.7,64.8,cylinder,unknown
+plain/20261213_155717_874_7.png,plain,sem ArUco,,8.9,12.1,plain,unknown
+plain/20261213_155717_874_8.png,plain,sem ArUco,,75.1,17.0,plain,unknown
+cube/20261213_155718_404_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155718_404_1.png,cylinder,ArUco,41,75.0,58.7,unknown,unknown
+cube/20261213_155718_404_2.png,cube,Cor+Forma 15/15,,30.7,39.0,cube,cube
+cylinder/20261213_155718_404_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155718_404_4.png,plain,sem ArUco,,8.9,11.8,plain,unknown
+plain/20261213_155718_404_5.png,plain,sem ArUco,,75.6,16.5,plain,unknown
+cube/20261213_155718_955_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155718_955_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cube/20261213_155718_955_2.png,cube,Cor+Forma 15/15,,30.8,39.0,cube,cube
+cylinder/20261213_155718_955_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155718_955_4.png,plain,sem ArUco,,8.9,11.8,plain,unknown
+plain/20261213_155718_955_5.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+cube/20261213_155719_484_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155719_484_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cube/20261213_155719_484_2.png,cube,Cor+Forma 15/15,,30.9,38.9,cube,cube
+cylinder/20261213_155719_484_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cylinder/20261213_155719_484_4.png,cylinder,Cor+Forma 0/1,,4.5,77.3,cylinder,unknown
+plain/20261213_155719_484_5.png,plain,sem ArUco,,8.8,11.9,plain,unknown
+plain/20261213_155719_484_6.png,plain,sem ArUco,,75.6,16.3,plain,unknown
+plain/20261213_155719_484_7.png,plain,sem ArUco,,47.1,79.0,plain,unknown
+cylinder/20261213_155720_023_0.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cube/20261213_155720_023_1.png,cube,Cor+Forma 15/15,,31.0,38.9,cube,cube
+cylinder/20261213_155720_023_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+plain/20261213_155720_023_3.png,plain,sem ArUco,,8.8,11.8,plain,unknown
+plain/20261213_155720_023_4.png,plain,sem ArUco,,75.1,16.9,plain,unknown
+cylinder/20261213_155720_581_0.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cylinder/20261213_155720_581_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155720_581_2.png,plain,sem ArUco,,8.9,11.8,plain,unknown
+plain/20261213_155720_581_3.png,plain,sem ArUco,,74.5,17.5,plain,unknown
+cylinder/20261213_155721_123_0.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cube/20261213_155721_123_1.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155721_123_2.png,cylinder,Cor+Forma 1/1,,56.6,38.7,cylinder,cylinder
+plain/20261213_155721_123_3.png,plain,sem ArUco,,8.9,11.7,plain,unknown
+plain/20261213_155721_123_4.png,plain,sem ArUco,,75.7,16.4,plain,unknown
+cube/20261213_155721_671_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155721_671_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cylinder/20261213_155721_671_2.png,cylinder,Cor+Forma 8/8,,56.5,38.7,cylinder,cylinder
+plain/20261213_155721_671_3.png,plain,sem ArUco,,8.9,11.9,plain,unknown
+plain/20261213_155721_671_4.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+cube/20261213_155722_179_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155722_179_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155722_179_2.png,cylinder,Cor+Forma 14/14,,56.6,38.7,cylinder,cylinder
+cube/20261213_155722_179_3.png,cube,Cor+Forma 6/6,,49.3,56.2,cube,cube
+plain/20261213_155722_179_4.png,plain,sem ArUco,,8.8,12.0,plain,unknown
+plain/20261213_155722_179_5.png,plain,sem ArUco,,75.7,16.4,plain,unknown
+cube/20261213_155722_681_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155722_681_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155722_681_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155722_681_3.png,cube,Cor+Forma 12/12,,49.3,56.2,cube,cube
+plain/20261213_155722_681_4.png,plain,sem ArUco,,8.9,12.0,plain,unknown
+plain/20261213_155722_681_5.png,plain,sem ArUco,,75.6,16.4,plain,unknown
+cube/20261213_155723_177_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155723_177_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cylinder/20261213_155723_177_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155723_177_3.png,cube,Cor+Forma 15/15,,49.6,56.1,cube,cube
+plain/20261213_155723_177_4.png,plain,sem ArUco,,8.8,11.9,plain,unknown
+plain/20261213_155723_177_5.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+cylinder/20261213_155723_676_0.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+cube/20261213_155723_676_1.png,cube,Cor+Forma 15/15,,50.2,55.9,cube,cube
+cylinder/20261213_155723_676_2.png,cylinder,Cor+Forma 0/1,,88.2,76.3,cylinder,unknown
+plain/20261213_155723_676_3.png,plain,sem ArUco,,8.1,14.0,plain,unknown
+plain/20261213_155723_676_4.png,plain,sem ArUco,,75.6,16.6,plain,unknown
+cylinder/20261213_155724_169_0.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155724_169_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155724_169_2.png,plain,sem ArUco,,75.0,17.1,plain,unknown
+cylinder/20261213_155724_713_0.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155724_713_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155724_713_2.png,cube,Cor+Forma 6/6,,48.8,56.6,cube,cube
+plain/20261213_155724_713_3.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+cube/20261213_155725_244_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155725_244_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cylinder/20261213_155725_244_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155725_244_3.png,cube,Cor+Forma 9/9,,48.5,56.6,cube,cube
+cylinder/20261213_155725_244_4.png,cylinder,Cor+Forma 0/2,,82.2,77.1,cylinder,unknown
+uncertain/20261213_155725_244_5.png,uncertain,Cor+Forma 0/4,,89.6,78.7,cylinder,cube
+plain/20261213_155725_244_6.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+plain/20261213_155725_244_7.png,plain,sem ArUco,,23.4,38.1,plain,unknown
+plain/20261213_155725_244_8.png,plain,sem ArUco,,35.3,77.3,plain,unknown
+cube/20261213_155725_790_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155725_790_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155725_790_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155725_790_3.png,cube,Cor+Forma 11/11,,49.4,56.3,cube,cube
+plain/20261213_155725_790_4.png,plain,sem ArUco,,75.6,16.4,plain,unknown
+plain/20261213_155725_790_5.png,plain,sem ArUco,,23.7,37.9,plain,unknown
+plain/20261213_155725_790_6.png,plain,sem ArUco,,35.5,77.2,plain,unknown
+cube/20261213_155726_293_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155726_293_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155726_293_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155726_293_3.png,cube,Cor+Forma 12/12,,49.2,56.4,cube,cube
+plain/20261213_155726_293_4.png,plain,sem ArUco,,75.7,16.4,plain,unknown
+plain/20261213_155726_293_5.png,plain,sem ArUco,,23.9,37.9,plain,unknown
+plain/20261213_155726_293_6.png,plain,sem ArUco,,36.4,77.5,plain,unknown
+cube/20261213_155726_827_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155726_827_1.png,cylinder,ArUco,41,73.4,59.9,unknown,unknown
+cylinder/20261213_155726_827_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cylinder/20261213_155726_827_3.png,cylinder,Cor+Forma 0/1,,39.8,78.5,cylinder,unknown
+plain/20261213_155726_827_4.png,plain,sem ArUco,,74.5,17.5,plain,unknown
+plain/20261213_155726_827_5.png,plain,sem ArUco,,23.7,37.9,plain,unknown
+plain/20261213_155726_827_6.png,plain,sem ArUco,,48.2,58.3,plain,unknown
+cube/20261213_155727_373_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155727_373_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155727_373_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155727_373_3.png,plain,sem ArUco,,75.6,16.3,plain,unknown
+plain/20261213_155727_373_4.png,plain,sem ArUco,,24.0,38.1,plain,unknown
+plain/20261213_155727_373_5.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+cylinder/20261213_155727_883_0.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155727_883_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155727_883_2.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+plain/20261213_155727_883_3.png,plain,sem ArUco,,23.7,38.1,plain,unknown
+plain/20261213_155727_883_4.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+cylinder/20261213_155728_406_0.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155728_406_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155728_406_2.png,plain,sem ArUco,,75.1,17.0,plain,unknown
+plain/20261213_155728_406_3.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+cube/20261213_155728_931_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155728_931_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155728_931_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155728_931_3.png,plain,sem ArUco,,75.6,16.3,plain,unknown
+plain/20261213_155728_931_4.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+plain/20261213_155728_931_5.png,plain,sem ArUco,,28.9,46.0,plain,unknown
+cube/20261213_155729_456_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155729_456_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155729_456_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155729_456_3.png,plain,sem ArUco,,75.6,16.3,plain,unknown
+plain/20261213_155729_456_4.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+plain/20261213_155729_456_5.png,plain,sem ArUco,,28.9,45.8,plain,unknown
+cube/20261213_155729_992_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155729_992_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155729_992_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155729_992_3.png,cube,Cor+Forma 2/2,,49.0,56.4,cube,cube
+plain/20261213_155729_992_4.png,plain,sem ArUco,,75.6,16.4,plain,unknown
+plain/20261213_155729_992_5.png,plain,sem ArUco,,48.0,58.3,plain,unknown
+plain/20261213_155729_992_6.png,plain,sem ArUco,,29.0,45.9,plain,unknown
+cylinder/20261213_155730_529_0.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155730_529_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155730_529_2.png,cube,Cor+Forma 3/3,,49.0,56.4,cube,cube
+plain/20261213_155730_529_3.png,plain,sem ArUco,,75.6,16.5,plain,unknown
+plain/20261213_155730_529_4.png,plain,sem ArUco,,28.9,46.1,plain,unknown
+cylinder/20261213_155731_067_0.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155731_067_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155731_067_2.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+plain/20261213_155731_067_3.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+cube/20261213_155731_612_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155731_612_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155731_612_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155731_612_3.png,plain,sem ArUco,,75.6,16.4,plain,unknown
+plain/20261213_155731_612_4.png,plain,sem ArUco,,48.1,58.4,plain,unknown
+cube/20261213_155732_150_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155732_150_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155732_150_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155732_150_3.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+plain/20261213_155732_150_4.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+plain/20261213_155732_150_5.png,plain,sem ArUco,,24.4,43.3,plain,unknown
+cube/20261213_155732_687_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155732_687_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155732_687_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155732_687_3.png,cube,Cor+Forma 1/1,,49.1,56.2,cube,cube
+cylinder/20261213_155732_687_4.png,cylinder,Cor+Forma 0/1,,31.2,74.9,cylinder,unknown
+plain/20261213_155732_687_5.png,plain,sem ArUco,,75.7,16.3,plain,unknown
+plain/20261213_155732_687_6.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+plain/20261213_155732_687_7.png,plain,sem ArUco,,23.8,43.6,plain,unknown
+cylinder/20261213_155733_225_0.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155733_225_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155733_225_2.png,cube,Cor+Forma 1/1,,49.2,56.3,cube,cube
+plain/20261213_155733_225_3.png,plain,sem ArUco,,75.1,16.9,plain,unknown
+plain/20261213_155733_225_4.png,plain,sem ArUco,,48.1,58.3,plain,unknown
+cube/20261213_155733_764_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155733_764_1.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155733_764_2.png,cube,Cor+Forma 2/2,,49.3,56.4,cube,cube
+plain/20261213_155733_764_3.png,plain,sem ArUco,,75.7,16.0,plain,unknown
+cube/20261213_155734_299_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155734_299_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155734_299_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155734_299_3.png,plain,sem ArUco,,75.7,16.4,plain,unknown
+plain/20261213_155734_299_4.png,plain,sem ArUco,,48.3,58.3,plain,unknown
+plain/20261213_155734_299_5.png,plain,sem ArUco,,4.7,75.9,plain,unknown
+cube/20261213_155734_835_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155734_835_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155734_835_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155734_835_3.png,plain,sem ArUco,,74.5,17.6,plain,unknown
+plain/20261213_155734_835_4.png,plain,sem ArUco,,48.2,58.3,plain,unknown
+cube/20261213_155735_360_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155735_360_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155735_360_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155735_360_3.png,cube,Cor+Forma 5/5,,49.2,56.3,cube,cube
+plain/20261213_155735_360_4.png,plain,sem ArUco,,75.6,16.5,plain,unknown
+plain/20261213_155735_360_5.png,plain,sem ArUco,,6.4,76.4,plain,unknown
+cube/20261213_155735_890_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155735_890_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155735_890_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155735_890_3.png,plain,sem ArUco,,74.7,17.6,plain,unknown
+plain/20261213_155735_890_4.png,plain,sem ArUco,,6.2,78.2,plain,unknown
+plain/20261213_155735_890_5.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+cube/20261213_155736_417_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155736_417_1.png,cylinder,ArUco,41,73.3,59.9,unknown,unknown
+cylinder/20261213_155736_417_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+plain/20261213_155736_417_3.png,plain,sem ArUco,,75.7,16.5,plain,unknown
+plain/20261213_155736_417_4.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+cube/20261213_155736_942_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155736_942_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155736_942_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155736_942_3.png,cube,Cor+Forma 2/2,,49.3,56.4,cube,cube
+plain/20261213_155736_942_4.png,plain,sem ArUco,,75.1,16.7,plain,unknown
+plain/20261213_155736_942_5.png,plain,sem ArUco,,48.0,58.4,plain,unknown
+cube/20261213_155737_472_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155737_472_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155737_472_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155737_472_3.png,cube,Cor+Forma 1/1,,49.1,56.3,cube,cube
+plain/20261213_155737_472_4.png,plain,sem ArUco,,74.5,17.5,plain,unknown
+cube/20261213_155738_018_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155738_018_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155738_018_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155738_018_3.png,cube,Cor+Forma 2/2,,48.9,56.3,cube,cube
+plain/20261213_155738_018_4.png,plain,sem ArUco,,75.6,16.4,plain,unknown
+cube/20261213_155738_549_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155738_549_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155738_549_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155738_549_3.png,cube,Cor+Forma 4/4,,49.3,56.3,cube,cube
+plain/20261213_155738_549_4.png,plain,sem ArUco,,75.7,16.5,plain,unknown
+cube/20261213_155739_079_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155739_079_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155739_079_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155739_079_3.png,cube,Cor+Forma 6/6,,49.2,56.3,cube,cube
+plain/20261213_155739_079_4.png,plain,sem ArUco,,75.9,16.6,plain,unknown
+cube/20261213_155739_617_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155739_617_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155739_617_2.png,cylinder,Cor+Forma 15/15,,56.5,38.6,cylinder,cylinder
+cube/20261213_155739_617_3.png,cube,Cor+Forma 8/8,,49.3,56.5,cube,cube
+plain/20261213_155739_617_4.png,plain,sem ArUco,,76.4,16.7,plain,unknown
+cube/20261213_155740_131_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155740_131_1.png,cylinder,ArUco,41,73.4,59.9,unknown,unknown
+cylinder/20261213_155740_131_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+plain/20261213_155740_131_3.png,plain,sem ArUco,,74.9,16.5,plain,unknown
+plain/20261213_155740_131_4.png,plain,sem ArUco,,47.8,57.7,plain,unknown
+cube/20261213_155740_657_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155740_657_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155740_657_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+cube/20261213_155740_657_3.png,cube,Cor+Forma 5/5,,49.3,56.4,cube,cube
+plain/20261213_155740_657_4.png,plain,sem ArUco,,74.8,16.6,plain,unknown
+plain/20261213_155740_657_5.png,plain,sem ArUco,,48.0,57.8,plain,unknown
+cube/20261213_155741_186_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155741_186_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155741_186_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155741_186_3.png,cube,Cor+Forma 11/11,,49.3,56.4,cube,cube
+plain/20261213_155741_186_4.png,plain,sem ArUco,,82.1,10.7,plain,unknown
+cube/20261213_155741_751_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155741_751_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155741_751_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155741_751_3.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+plain/20261213_155741_751_4.png,plain,sem ArUco,,52.7,9.4,plain,unknown
+cube/20261213_155742_304_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155742_304_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155742_304_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155742_304_3.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+plain/20261213_155742_304_4.png,plain,sem ArUco,,48.5,13.9,plain,unknown
+cube/20261213_155742_850_0.png,cube,ArUco,31,19.5,63.3,unknown,unknown
+cylinder/20261213_155742_850_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155742_850_2.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+cube/20261213_155742_850_3.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+plain/20261213_155742_850_4.png,plain,sem ArUco,,51.8,9.7,plain,unknown
+cube/20261213_155743_397_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155743_397_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155743_397_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155743_397_3.png,cube,Cor+Forma 15/15,,49.3,56.3,cube,cube
+plain/20261213_155743_397_4.png,plain,sem ArUco,,50.6,17.0,plain,unknown
+cube/20261213_155743_952_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155743_952_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155743_952_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cube/20261213_155744_487_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155744_487_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cube/20261213_155744_487_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+plain/20261213_155744_487_3.png,plain,sem ArUco,,49.7,34.8,plain,unknown
+cube/20261213_155745_027_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155745_027_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cube/20261213_155745_027_2.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+plain/20261213_155745_027_3.png,plain,sem ArUco,,49.8,35.1,plain,unknown
+cube/20261213_155745_562_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155745_562_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cube/20261213_155745_562_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155745_562_3.png,cylinder,Cor+Forma 7/7,,56.6,38.7,cylinder,cylinder
+cube/20261213_155746_090_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155746_090_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155746_090_2.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+cylinder/20261213_155746_090_3.png,cylinder,Cor+Forma 14/14,,56.6,38.7,cylinder,cylinder
+plain/20261213_155746_090_4.png,plain,sem ArUco,,22.0,35.9,plain,unknown
+plain/20261213_155746_090_5.png,plain,sem ArUco,,41.7,1.3,plain,unknown
+cube/20261213_155746_647_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155746_647_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155746_647_2.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+cylinder/20261213_155746_647_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155746_647_4.png,plain,sem ArUco,,22.1,35.8,plain,unknown
+cube/20261213_155747_131_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155747_131_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155747_131_2.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+cylinder/20261213_155747_131_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155747_131_4.png,plain,sem ArUco,,22.4,36.3,plain,unknown
+cube/20261213_155747_657_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155747_657_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155747_657_2.png,cube,Cor+Forma 15/15,,49.2,56.4,cube,cube
+cylinder/20261213_155747_657_3.png,cylinder,Cor+Forma 15/15,,56.5,38.7,cylinder,cylinder
+cube/20261213_155748_197_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155748_197_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155748_197_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155748_197_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155748_197_4.png,plain,sem ArUco,,21.8,6.7,plain,unknown
+cube/20261213_155748_756_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155748_756_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155748_756_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155748_756_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155748_756_4.png,plain,sem ArUco,,12.2,8.5,plain,unknown
+cube/20261213_155749_281_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155749_281_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cube/20261213_155749_281_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155749_281_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155749_281_4.png,plain,sem ArUco,,12.6,8.7,plain,unknown
+plain/20261213_155749_281_5.png,plain,sem ArUco,,21.4,7.2,plain,unknown
+cube/20261213_155749_792_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155749_792_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155749_792_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155749_792_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155749_792_4.png,plain,sem ArUco,,28.4,6.9,plain,unknown
+cube/20261213_155750_335_0.png,cube,ArUco,31,19.7,63.3,unknown,unknown
+cylinder/20261213_155750_335_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cube/20261213_155750_335_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155750_335_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155750_335_4.png,plain,sem ArUco,,83.2,10.2,plain,unknown
+cube/20261213_155750_878_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155750_878_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155750_878_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155750_878_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155750_878_4.png,plain,sem ArUco,,80.1,14.6,plain,unknown
+cube/20261213_155751_403_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155751_403_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155751_403_2.png,cube,Cor+Forma 15/15,,49.3,56.4,cube,cube
+cylinder/20261213_155751_403_3.png,cylinder,Cor+Forma 15/15,,56.6,38.6,cylinder,cylinder
+plain/20261213_155751_403_4.png,plain,sem ArUco,,80.2,14.6,plain,unknown
+cube/20261213_155751_945_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155751_945_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cube/20261213_155751_945_2.png,cube,Cor+Forma 15/15,,49.4,56.3,cube,cube
+cylinder/20261213_155751_945_3.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155751_945_4.png,plain,sem ArUco,,79.5,14.8,plain,unknown
+cube/20261213_155752_492_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155752_492_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+plain/20261213_155752_492_2.png,plain,sem ArUco,,80.1,14.6,plain,unknown
+cube/20261213_155753_048_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155753_048_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155753_048_2.png,cylinder,Cor+Forma 5/5,,56.6,38.7,cylinder,cylinder
+plain/20261213_155753_048_3.png,plain,sem ArUco,,80.1,14.6,plain,unknown
+plain/20261213_155753_048_4.png,plain,sem ArUco,,31.0,4.8,plain,unknown
+cube/20261213_155753_597_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155753_597_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155753_597_2.png,cylinder,Cor+Forma 12/12,,56.6,38.7,cylinder,cylinder
+cube/20261213_155753_597_3.png,cube,Cor+Forma 6/6,,40.1,24.9,cube,cube
+plain/20261213_155753_597_4.png,plain,sem ArUco,,80.1,14.5,plain,unknown
+plain/20261213_155753_597_5.png,plain,sem ArUco,,50.7,1.3,plain,unknown
+cube/20261213_155754_144_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155754_144_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155754_144_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155754_144_3.png,cube,Cor+Forma 13/13,,40.2,25.0,cube,cube
+plain/20261213_155754_144_4.png,plain,sem ArUco,,80.1,14.5,plain,unknown
+plain/20261213_155754_144_5.png,plain,sem ArUco,,25.7,6.0,plain,unknown
+cube/20261213_155754_675_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155754_675_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155754_675_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155754_675_3.png,cube,Cor+Forma 15/15,,40.5,25.1,cube,cube
+plain/20261213_155754_675_4.png,plain,sem ArUco,,82.1,12.4,plain,unknown
+plain/20261213_155754_675_5.png,plain,sem ArUco,,27.7,7.0,plain,unknown
+cube/20261213_155755_220_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155755_220_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155755_220_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155755_220_3.png,plain,sem ArUco,,27.8,7.1,plain,unknown
+cube/20261213_155755_764_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155755_764_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155755_764_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155755_764_3.png,plain,sem ArUco,,88.9,46.0,plain,unknown
+cube/20261213_155756_282_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155756_282_1.png,cylinder,ArUco,41,73.4,59.7,unknown,unknown
+cylinder/20261213_155756_282_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155756_282_3.png,plain,sem ArUco,,79.9,14.3,plain,unknown
+plain/20261213_155756_282_4.png,plain,sem ArUco,,88.1,45.7,plain,unknown
+cube/20261213_155756_799_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155756_799_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155756_799_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155756_799_3.png,plain,sem ArUco,,79.3,14.4,plain,unknown
+plain/20261213_155756_799_4.png,plain,sem ArUco,,88.2,45.6,plain,unknown
+cube/20261213_155757_323_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155757_323_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155757_323_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155757_323_3.png,plain,sem ArUco,,80.2,14.1,plain,unknown
+plain/20261213_155757_323_4.png,plain,sem ArUco,,88.0,45.6,plain,unknown
+cube/20261213_155757_857_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155757_857_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155757_857_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155758_410_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155758_410_1.png,cylinder,ArUco,41,73.5,59.8,unknown,unknown
+cylinder/20261213_155758_410_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155758_410_3.png,plain,sem ArUco,,80.3,14.4,plain,unknown
+cube/20261213_155758_935_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155758_935_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155758_935_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+plain/20261213_155758_935_3.png,plain,sem ArUco,,78.7,15.4,plain,unknown
+cube/20261213_155759_475_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155759_475_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155759_475_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155759_475_3.png,cube,Cor+Forma 4/4,,40.2,24.9,cube,cube
+plain/20261213_155759_475_4.png,plain,sem ArUco,,81.0,12.1,plain,unknown
+plain/20261213_155759_475_5.png,plain,sem ArUco,,27.5,7.1,plain,unknown
+plain/20261213_155759_475_6.png,plain,sem ArUco,,86.5,5.2,plain,unknown
+plain/20261213_155759_475_7.png,plain,sem ArUco,,79.3,19.6,plain,unknown
+cube/20261213_155800_027_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155800_027_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155800_027_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155800_027_3.png,cube,Cor+Forma 11/11,,40.1,24.9,cube,cube
+plain/20261213_155800_027_4.png,plain,sem ArUco,,27.5,7.1,plain,unknown
+plain/20261213_155800_027_5.png,plain,sem ArUco,,78.5,19.6,plain,unknown
+cube/20261213_155800_586_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155800_586_1.png,cylinder,ArUco,41,73.5,59.8,unknown,unknown
+cylinder/20261213_155800_586_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155800_586_3.png,cube,Cor+Forma 15/15,,40.1,24.9,cube,cube
+plain/20261213_155800_586_4.png,plain,sem ArUco,,27.3,7.0,plain,unknown
+plain/20261213_155800_586_5.png,plain,sem ArUco,,79.1,19.5,plain,unknown
+cube/20261213_155801_124_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155801_124_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155801_124_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155801_124_3.png,cube,Cor+Forma 15/15,,40.1,24.9,cube,cube
+plain/20261213_155801_124_4.png,plain,sem ArUco,,27.4,7.0,plain,unknown
+plain/20261213_155801_124_5.png,plain,sem ArUco,,78.9,19.6,plain,unknown
+plain/20261213_155801_124_6.png,plain,sem ArUco,,73.8,3.7,plain,unknown
+plain/20261213_155801_124_7.png,plain,sem ArUco,,67.6,3.5,plain,unknown
+cube/20261213_155801_679_0.png,cube,ArUco,31,19.7,63.3,unknown,unknown
+cylinder/20261213_155801_679_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155801_679_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155801_679_3.png,cube,Cor+Forma 15/15,,40.1,24.9,cube,cube
+plain/20261213_155801_679_4.png,plain,sem ArUco,,27.5,6.9,plain,unknown
+plain/20261213_155801_679_5.png,plain,sem ArUco,,78.8,21.8,plain,unknown
+plain/20261213_155801_679_6.png,plain,sem ArUco,,74.4,13.4,plain,unknown
+plain/20261213_155801_679_7.png,plain,sem ArUco,,64.7,3.9,plain,unknown
+cube/20261213_155802_193_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155802_193_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155802_193_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155802_193_3.png,cube,Cor+Forma 15/15,,40.1,24.9,cube,cube
+plain/20261213_155802_193_4.png,plain,sem ArUco,,27.3,7.0,plain,unknown
+plain/20261213_155802_193_5.png,plain,sem ArUco,,78.8,21.5,plain,unknown
+cube/20261213_155802_728_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155802_728_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155802_728_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155802_728_3.png,cube,Cor+Forma 15/15,,40.1,24.9,cube,cube
+plain/20261213_155802_728_4.png,plain,sem ArUco,,24.6,5.5,plain,unknown
+plain/20261213_155802_728_5.png,plain,sem ArUco,,78.7,21.9,plain,unknown
+cube/20261213_155803_272_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155803_272_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155803_272_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155803_272_3.png,cube,Cor+Forma 15/15,,40.2,25.0,cube,cube
+plain/20261213_155803_272_4.png,plain,sem ArUco,,24.6,5.5,plain,unknown
+cube/20261213_155803_795_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155803_795_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155803_795_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155803_795_3.png,cube,Cor+Forma 15/15,,39.8,25.2,cube,cube
+cylinder/20261213_155803_795_4.png,cylinder,Cor+Forma 0/2,,25.1,5.2,cylinder,unknown
+plain/20261213_155803_795_5.png,plain,sem ArUco,,25.5,5.3,plain,unknown
+cube/20261213_155804_344_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155804_344_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155804_344_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+uncertain/20261213_155804_344_3.png,uncertain,Cor+Forma 0/3,,25.5,5.3,cylinder,cube
+cube/20261213_155804_344_4.png,cube,Cor+Forma 3/3,,40.7,24.4,cube,cube
+plain/20261213_155804_344_5.png,plain,sem ArUco,,78.7,21.8,plain,unknown
+plain/20261213_155804_344_6.png,plain,sem ArUco,,31.5,44.7,plain,unknown
+cube/20261213_155804_901_0.png,cube,ArUco,31,19.6,63.4,unknown,unknown
+cylinder/20261213_155804_901_1.png,cylinder,ArUco,41,73.4,59.7,unknown,unknown
+cylinder/20261213_155804_901_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155804_901_3.png,cube,Cor+Forma 10/10,,40.6,24.4,cube,cube
+plain/20261213_155804_901_4.png,plain,sem ArUco,,78.6,22.3,plain,unknown
+plain/20261213_155804_901_5.png,plain,sem ArUco,,31.7,43.7,plain,unknown
+plain/20261213_155804_901_6.png,plain,sem ArUco,,27.1,2.6,plain,unknown
+cube/20261213_155805_435_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155805_435_1.png,cylinder,ArUco,41,73.5,59.8,unknown,unknown
+cylinder/20261213_155805_435_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155805_435_3.png,cube,Cor+Forma 15/15,,41.1,24.4,cube,cube
+plain/20261213_155805_435_4.png,plain,sem ArUco,,78.6,22.3,plain,unknown
+plain/20261213_155805_435_5.png,plain,sem ArUco,,31.7,43.8,plain,unknown
+cube/20261213_155805_999_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155805_999_1.png,cylinder,ArUco,41,73.3,59.8,unknown,unknown
+cylinder/20261213_155805_999_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155805_999_3.png,cube,Cor+Forma 15/15,,40.7,24.4,cube,cube
+plain/20261213_155805_999_4.png,plain,sem ArUco,,78.5,22.3,plain,unknown
+plain/20261213_155805_999_5.png,plain,sem ArUco,,31.7,43.7,plain,unknown
+cube/20261213_155806_555_0.png,cube,ArUco,31,19.7,63.3,unknown,unknown
+cylinder/20261213_155806_555_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155806_555_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155806_555_3.png,cube,Cor+Forma 15/15,,40.6,24.5,cube,cube
+plain/20261213_155806_555_4.png,plain,sem ArUco,,78.7,22.1,plain,unknown
+plain/20261213_155806_555_5.png,plain,sem ArUco,,31.6,43.9,plain,unknown
+cube/20261213_155807_119_0.png,cube,ArUco,31,19.7,63.3,unknown,unknown
+cylinder/20261213_155807_119_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155807_119_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155807_119_3.png,cube,Cor+Forma 15/15,,40.6,24.5,cube,cube
+plain/20261213_155807_119_4.png,plain,sem ArUco,,78.5,22.0,plain,unknown
+plain/20261213_155807_119_5.png,plain,sem ArUco,,31.6,43.9,plain,unknown
+cube/20261213_155807_660_0.png,cube,ArUco,31,19.6,63.3,unknown,unknown
+cylinder/20261213_155807_660_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155807_660_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155807_660_3.png,cube,Cor+Forma 15/15,,40.6,24.4,cube,cube
+plain/20261213_155807_660_4.png,plain,sem ArUco,,78.8,21.9,plain,unknown
+plain/20261213_155807_660_5.png,plain,sem ArUco,,31.3,44.9,plain,unknown
+cube/20261213_155808_199_0.png,cube,ArUco,31,19.7,63.4,unknown,unknown
+cylinder/20261213_155808_199_1.png,cylinder,ArUco,41,73.4,59.8,unknown,unknown
+cylinder/20261213_155808_199_2.png,cylinder,Cor+Forma 15/15,,56.6,38.7,cylinder,cylinder
+cube/20261213_155808_199_3.png,cube,Cor+Forma 15/15,,40.7,24.4,cube,cube
+plain/20261213_155808_199_4.png,plain,sem ArUco,,78.7,22.3,plain,unknown
+plain/20261213_155808_199_5.png,plain,sem ArUco,,31.3,45.1,plain,unknown

@@ -1,0 +1,8 @@
+# Projeto Thymio — dependências (Python 3.10 ou superior)
+# Instalar com o ambiente virtual ativo:
+#     python -m pip install -r requirements.txt
+
+opencv-python>=4.7     # cv2: câmara, cores, formas e ArUco (vision.py, make_markers.py)
+numpy                  # cálculos de imagem (vision.py)
+thymiodirect           # ligação ao robô (robot.py)
+pillow                 # gerar o PDF dos marcadores (make_markers.py)

@@ -1,0 +1,71 @@
+Classificador cubo / cilindro / lixo — deixar uma sessao de fora
+
+Teste em dataset_sessao1 (2493 recortes), treino nas restantes:
+  REGRA : exatidao=1.000  F1 macro=1.000
+    real \ previsto      cube  cylinder     plain
+                cube       810         0         0
+            cylinder         0       870         0
+               plain         0         0       813
+  MODELO: exatidao=1.000  F1 macro=1.000
+    real \ previsto      cube  cylinder     plain
+                cube       810         0         0
+            cylinder         0       870         0
+               plain         0         0       813
+
+Teste em dataset_sessao2 (1104 recortes), treino nas restantes:
+  REGRA : exatidao=0.964  F1 macro=0.959
+    real \ previsto      cube  cylinder     plain
+                cube       291         0        40
+            cylinder         0       453         0
+               plain         0         0       320
+  MODELO: exatidao=1.000  F1 macro=1.000
+    real \ previsto      cube  cylinder     plain
+                cube       331         0         0
+            cylinder         0       453         0
+               plain         0         0       320
+
+Teste em dataset_sessao3 (938 recortes), treino nas restantes:
+  REGRA : exatidao=1.000  F1 macro=0.667
+    real \ previsto      cube  cylinder     plain
+                cube         0         0         0
+            cylinder         0       527         0
+               plain         0         0       411
+  MODELO: exatidao=0.943  F1 macro=0.631
+    real \ previsto      cube  cylinder     plain
+                cube         0         0         0
+            cylinder         0       521         6
+               plain         9        38       364
+
+Teste em dataset_sessao4 (1445 recortes), treino nas restantes:
+  REGRA : exatidao=0.920  F1 macro=0.919
+    real \ previsto      cube  cylinder     plain
+                cube       395         0       114
+            cylinder         0       493         1
+               plain         0         1       441
+  MODELO: exatidao=0.982  F1 macro=0.982
+    real \ previsto      cube  cylinder     plain
+                cube       484         0        25
+            cylinder         0       493         1
+               plain         0         0       442
+
+Teste em dataset_sessao5 (1235 recortes), treino nas restantes:
+  REGRA : exatidao=0.823  F1 macro=0.803
+    real \ previsto      cube  cylinder     plain
+                cube       176         0       213
+            cylinder         0       419         6
+               plain         0         0       421
+  MODELO: exatidao=0.998  F1 macro=0.998
+    real \ previsto      cube  cylinder     plain
+                cube       388         0         1
+            cylinder         0       424         1
+               plain         1         0       420
+
+Resumo (exatidao / F1 macro):
+  dataset_sessao1: regra 1.000 / 1.000   modelo 1.000 / 1.000
+  dataset_sessao2: regra 0.964 / 0.959   modelo 1.000 / 1.000
+  dataset_sessao3: regra 1.000 / 0.667   modelo 0.943 / 0.631
+  dataset_sessao4: regra 0.920 / 0.919   modelo 0.982 / 0.982
+  dataset_sessao5: regra 0.823 / 0.803   modelo 0.998 / 0.998
+  MEDIA: regra 0.941 / 0.869   modelo 0.985 / 0.922
+
+Modelo final treinado com 7215 recortes: classifier.joblib
